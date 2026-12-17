@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6f5ee">
+    <title>Simulacro de roboética · Do the damn exam</title>
+    <link rel="stylesheet" href="./styles.css">
+    <script type="module" src="./app.mjs"></script>
+  </head>
+  <body>
+    <header class="masthead">
+      <div class="shell masthead-inner">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>Do the damn exam</span>
+      </div>
+    </header>
+
+    <main class="shell">
+      <section id="welcome" class="welcome layout" aria-labelledby="welcome-title">
+        <div class="intro">
+          <h1 id="welcome-title" tabindex="-1">Simulacro de<br class="intro-break"> roboética</h1>
+          <p>Practica con 40 preguntas del banco. Al terminar podrás revisar tus respuestas y consultar en el manual las soluciones que necesitas repasar.</p>
+          <dl class="exam-rules">
+            <div>
+              <dt>Para aprobar</dt>
+              <dd>5,00 de 10</dd>
+            </div>
+            <div>
+              <dt>Penalización</dt>
+              <dd>3 fallos restan 1 acierto</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="panel bank-panel">
+          <h2>Banco de preguntas</h2>
+          <div class="bank-status" role="status" aria-atomic="true">
+            <div id="bank-count" class="bank-count" hidden>
+              <strong id="available"></strong>
+              <span id="available-label"></span>
+            </div>
+            <p id="bank-message">Cargando los capítulos del banco…</p>
+          </div>
+          <button type="button" class="button primary stretch" id="start" disabled>
+            Iniciar simulacro <span aria-hidden="true">→</span>
+          </button>
+          <div id="bank-issues" class="bank-issues" hidden>
+            <p>Capítulos que no se han podido cargar</p>
+            <ul id="issues-list"></ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="exam" class="exam layout" aria-label="Simulacro en curso" hidden>
+        <div>
+          <div class="panel question-panel">
+            <p id="question-position" class="question-position"></p>
+            <h1 id="question-title" class="question-title" tabindex="-1"></h1>
+            <fieldset aria-labelledby="question-title">
+              <div id="options" class="options"></div>
+            </fieldset>
+            <button type="button" id="clear-answer" class="text-button" disabled>Dejar en blanco</button>
+          </div>
+
+          <nav class="question-actions" aria-label="Anterior y siguiente">
+            <button type="button" class="button secondary" id="previous"><span aria-hidden="true">←</span> Anterior</button>
+            <button type="button" class="button secondary" id="next">Siguiente <span aria-hidden="true">→</span></button>
+          </nav>
+        </div>
+
+        <aside class="panel progress-panel" aria-labelledby="progress-title">
+          <h2 id="progress-title">Preguntas</h2>
+          <p id="progress-label" class="progress-label" role="status"></p>
+          <progress id="progress" aria-labelledby="progress-label"></progress>
+          <nav class="question-grid" id="question-grid" aria-label="Ir a una pregunta"></nav>
+          <button type="button" class="button primary stretch" id="finish">Finalizar simulacro</button>
+        </aside>
+      </section>
+
+      <section id="results" class="results" aria-labelledby="results-title" hidden>
+        <div class="panel results-panel">
+          <div>
+            <h1 id="results-title" tabindex="-1">Resultado del simulacro</h1>
+            <p class="grade"><strong id="score"></strong> <span>de 10</span></p>
+            <p id="verdict" class="badge"></p>
+          </div>
+          <dl class="totals">
+            <div>
+              <dt>Acertadas</dt>
+              <dd id="correct-total"></dd>
+            </div>
+            <div>
+              <dt>Falladas</dt>
+              <dd id="incorrect-total"></dd>
+            </div>
+            <div>
+              <dt>En blanco</dt>
+              <dd id="blank-total"></dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="review-header">
+          <h2>Revisión de preguntas</h2>
+          <button type="button" class="button secondary" id="restart">Volver al inicio</button>
+        </div>
+        <ol id="review" class="review"></ol>
+      </section>
+    </main>
+
+    <dialog id="finish-dialog" aria-labelledby="finish-title" aria-describedby="finish-message">
+      <form method="dialog">
+        <h2 id="finish-title">¿Finalizar el simulacro?</h2>
+        <p id="finish-message"></p>
+        <div class="dialog-actions">
+          <button type="submit" class="button secondary" value="continue" autofocus>Seguir respondiendo</button>
+          <button type="submit" class="button primary" value="finish">Ver resultado</button>
+        </div>
+      </form>
+    </dialog>
+  </body>
+</html>

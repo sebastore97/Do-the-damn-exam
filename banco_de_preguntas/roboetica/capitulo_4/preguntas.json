@@ -1,0 +1,602 @@
+[
+  {
+    "id": "roboetica-04-001",
+    "capitulo": 4,
+    "enunciado": "¿Cuál es el fin interno de la inteligencia robótica en la propuesta dialógica y cordial del manual?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Conseguir financiación estable para mantener la actividad."
+      },
+      {
+        "id": "2",
+        "texto": "Consolidar el prestigio de los profesionales del sector."
+      },
+      {
+        "id": "3",
+        "texto": "Atender necesidades humanas con calidad, responsabilidad y sentido de justicia."
+      },
+      {
+        "id": "4",
+        "texto": "Aumentar el margen de beneficio por cada producto vendido."
+      },
+      {
+        "id": "5",
+        "texto": "Ampliar la capacidad de difusión de los nuevos productos."
+      }
+    ],
+    "opcion_correcta_id": "3",
+    "pagina_enunciado": 62,
+    "pagina_respuesta": 62
+  },
+  {
+    "id": "roboetica-04-002",
+    "capitulo": 4,
+    "enunciado": "¿Qué aporta la compasión a la propuesta dialógica y cordial de una ética de la inteligencia robótica?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Un mecanismo para repartir la financiación entre proyectos comerciales."
+      },
+      {
+        "id": "2",
+        "texto": "La preocupación por reducir la vulnerabilidad humana, en especial la de quienes más sufren."
+      },
+      {
+        "id": "3",
+        "texto": "Una regla que permite decidir por los afectados cuando discrepan entre sí."
+      },
+      {
+        "id": "4",
+        "texto": "Un método para identificar el producto con mayor demanda social."
+      },
+      {
+        "id": "5",
+        "texto": "Un procedimiento para probar que el rendimiento de cada sistema es reproducible."
+      }
+    ],
+    "opcion_correcta_id": "2",
+    "pagina_enunciado": 62,
+    "pagina_respuesta": 62
+  },
+  {
+    "id": "roboetica-04-003",
+    "capitulo": 4,
+    "enunciado": "¿Qué institución creó el grupo de expertos de alto nivel que redactó las Directrices éticas para una IA confiable examinadas en el capítulo 4?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "La Comisión Europea."
+      },
+      {
+        "id": "2",
+        "texto": "El Parlamento Europeo."
+      },
+      {
+        "id": "3",
+        "texto": "El Consejo de Europa."
+      },
+      {
+        "id": "4",
+        "texto": "El Comité Económico y Social Europeo."
+      },
+      {
+        "id": "5",
+        "texto": "El Supervisor Europeo de Protección de Datos."
+      }
+    ],
+    "opcion_correcta_id": "1",
+    "pagina_enunciado": 65,
+    "pagina_respuesta": 65
+  },
+  {
+    "id": "roboetica-04-004",
+    "capitulo": 4,
+    "enunciado": "¿En qué fundamenta García-Marzá el valor moral de los principios para una IA confiable al criticar el método de selección de las Directrices éticas examinadas en el capítulo 4?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "En la coincidencia con el mayor número de códigos internacionales."
+      },
+      {
+        "id": "2",
+        "texto": "En la analogía técnica entre entornos digitales y sistemas vivos."
+      },
+      {
+        "id": "3",
+        "texto": "En el grado de implantación comercial de los principios seleccionados."
+      },
+      {
+        "id": "4",
+        "texto": "En el consenso de especialistas surgido de la comparación de documentos."
+      },
+      {
+        "id": "5",
+        "texto": "En la protección del valor intrínseco de las personas, su dignidad."
+      }
+    ],
+    "opcion_correcta_id": "5",
+    "pagina_enunciado": 67,
+    "pagina_respuesta": 67
+  },
+  {
+    "id": "roboetica-04-005",
+    "capitulo": 4,
+    "enunciado": "¿Qué valor debe complementar a la transparencia, según García-Marzá, para que la explicabilidad contribuya a una IA confiable?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "La competencia técnica de los auditores."
+      },
+      {
+        "id": "2",
+        "texto": "La rapidez con que se divulgan los informes."
+      },
+      {
+        "id": "3",
+        "texto": "La uniformidad de los formatos de publicación."
+      },
+      {
+        "id": "4",
+        "texto": "La capacidad predictiva del sistema."
+      },
+      {
+        "id": "5",
+        "texto": "La participación de los afectados."
+      }
+    ],
+    "opcion_correcta_id": "5",
+    "pagina_enunciado": 68,
+    "pagina_respuesta": 68
+  },
+  {
+    "id": "roboetica-04-006",
+    "capitulo": 4,
+    "enunciado": "¿Qué principio figuraba en el borrador de 2018 y quedó fuera de la versión definitiva de las Directrices éticas para una IA confiable?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "No maleficencia."
+      },
+      {
+        "id": "2",
+        "texto": "Justicia."
+      },
+      {
+        "id": "3",
+        "texto": "Explicabilidad."
+      },
+      {
+        "id": "4",
+        "texto": "Autonomía."
+      },
+      {
+        "id": "5",
+        "texto": "Beneficencia."
+      }
+    ],
+    "opcion_correcta_id": "5",
+    "pagina_enunciado": 70,
+    "pagina_respuesta": 70
+  },
+  {
+    "id": "roboetica-04-007",
+    "capitulo": 4,
+    "enunciado": "¿Qué desequilibrio en la composición del grupo europeo de expertos de alto nivel en IA señala la crítica recogida en el capítulo 4?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Una mayoría de organizaciones de consumidores frente a poca representación académica."
+      },
+      {
+        "id": "2",
+        "texto": "El predominio de especialistas en filosofía moral frente a una escasa presencia empresarial."
+      },
+      {
+        "id": "3",
+        "texto": "La ausencia de profesionales de tecnología pese al predominio de los organismos reguladores."
+      },
+      {
+        "id": "4",
+        "texto": "La abundancia de representantes empresariales y tecnólogos frente a la escasez de especialistas en filosofía moral."
+      },
+      {
+        "id": "5",
+        "texto": "La representación equivalente de todos los países frente a una distribución desigual de la financiación."
+      }
+    ],
+    "opcion_correcta_id": "4",
+    "pagina_enunciado": 70,
+    "pagina_respuesta": 70
+  },
+  {
+    "id": "roboetica-04-008",
+    "capitulo": 4,
+    "enunciado": "Según la jerarquía de las leyes de Asimov descrita en el capítulo 4, ¿cómo debe actuar un robot si la única forma de conservarse es desobedecer una orden humana compatible con la ley cero y la primera ley?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Debe obedecer, porque proteger su existencia queda subordinado a esa orden."
+      },
+      {
+        "id": "2",
+        "texto": "Debe aplazar la decisión hasta que todas las personas afectadas autoricen el daño."
+      },
+      {
+        "id": "3",
+        "texto": "Debe desobedecer, porque proteger su existencia tiene prioridad sobre cualquier orden."
+      },
+      {
+        "id": "4",
+        "texto": "Puede dar prioridad a su propia conservación si la orden procede de una sola persona."
+      },
+      {
+        "id": "5",
+        "texto": "Puede elegir la opción que prolongue más su vida útil sin atender a la orden."
+      }
+    ],
+    "opcion_correcta_id": "1",
+    "pagina_enunciado": 72,
+    "pagina_respuesta": 72
+  },
+  {
+    "id": "roboetica-04-009",
+    "capitulo": 4,
+    "enunciado": "¿En qué centra la atención la ética de la inteligencia robótica frente a planteamientos que atribuyen al robot la responsabilidad de sus actos?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "En cómo deben las personas diseñar, desarrollar, aplicar y utilizar esas máquinas."
+      },
+      {
+        "id": "2",
+        "texto": "En reproducir por completo el razonamiento moral humano en los sistemas de decisión."
+      },
+      {
+        "id": "3",
+        "texto": "En conseguir que la máquina decida qué reglas conviene aplicar a sus usuarios."
+      },
+      {
+        "id": "4",
+        "texto": "En clasificar los robots según el grado de culpa que puedan llegar a tener."
+      },
+      {
+        "id": "5",
+        "texto": "En codificar órdenes para que el robot pueda asumir por sí mismo la responsabilidad moral."
+      }
+    ],
+    "opcion_correcta_id": "1",
+    "pagina_enunciado": 72,
+    "pagina_respuesta": 72
+  },
+  {
+    "id": "roboetica-04-010",
+    "capitulo": 4,
+    "enunciado": "En la descripción del principio de no maleficencia, ¿qué alcance tiene el daño que debe evitarse?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Se limita a lesiones físicas causadas por la máquina."
+      },
+      {
+        "id": "2",
+        "texto": "Se reduce a fallos técnicos que paralicen el sistema."
+      },
+      {
+        "id": "3",
+        "texto": "Se restringe a pérdidas materiales que puedan valorarse en dinero."
+      },
+      {
+        "id": "4",
+        "texto": "Abarca perjuicios económicos solo cuando existe una lesión corporal."
+      },
+      {
+        "id": "5",
+        "texto": "Abarca perjuicios físicos, psicológicos, económicos, intelectuales, sociales y morales."
+      }
+    ],
+    "opcion_correcta_id": "5",
+    "pagina_enunciado": 73,
+    "pagina_respuesta": 73
+  },
+  {
+    "id": "roboetica-04-011",
+    "capitulo": 4,
+    "enunciado": "¿Qué principio protege la posibilidad de que una persona decida si quiere someterse a una decisión automatizada?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "La no maleficencia."
+      },
+      {
+        "id": "2",
+        "texto": "La autonomía."
+      },
+      {
+        "id": "3",
+        "texto": "La beneficencia."
+      },
+      {
+        "id": "4",
+        "texto": "La justicia."
+      },
+      {
+        "id": "5",
+        "texto": "La explicabilidad."
+      }
+    ],
+    "opcion_correcta_id": "2",
+    "pagina_enunciado": 74,
+    "pagina_respuesta": 74
+  },
+  {
+    "id": "roboetica-04-012",
+    "capitulo": 4,
+    "enunciado": "¿A qué principio vincula el capítulo 4 la reparación a quienes sufren daños como consecuencia de la IA?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "La beneficencia."
+      },
+      {
+        "id": "2",
+        "texto": "La autonomía."
+      },
+      {
+        "id": "3",
+        "texto": "La explicabilidad."
+      },
+      {
+        "id": "4",
+        "texto": "La no maleficencia."
+      },
+      {
+        "id": "5",
+        "texto": "La justicia."
+      }
+    ],
+    "opcion_correcta_id": "5",
+    "pagina_enunciado": 74,
+    "pagina_respuesta": 74
+  },
+  {
+    "id": "roboetica-04-013",
+    "capitulo": 4,
+    "enunciado": "¿Qué orden de prioridad tienen los cinco principios de la ética de la inteligencia robótica descritos en el capítulo 4?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Todos quedan subordinados a la no maleficencia en cualquier situación."
+      },
+      {
+        "id": "2",
+        "texto": "Carecen de orden jerárquico fijo y pueden entrar en conflicto al aplicarse."
+      },
+      {
+        "id": "3",
+        "texto": "Todos quedan subordinados a la explicabilidad cuando hay varias alternativas."
+      },
+      {
+        "id": "4",
+        "texto": "La beneficencia prevalece si los resultados se pueden medir."
+      },
+      {
+        "id": "5",
+        "texto": "La autonomía prevalece salvo cuando la explicación llega después de la decisión."
+      }
+    ],
+    "opcion_correcta_id": "2",
+    "pagina_enunciado": 74,
+    "pagina_respuesta": 74
+  },
+  {
+    "id": "roboetica-04-014",
+    "capitulo": 4,
+    "enunciado": "¿Cuándo deben aplicarse los siete requisitos de las Directrices éticas para una IA confiable descritos en el capítulo 4?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Solo al comprobar el sistema antes de ponerlo en servicio."
+      },
+      {
+        "id": "2",
+        "texto": "Al final del ciclo, cuando ya pueden medirse todos los impactos."
+      },
+      {
+        "id": "3",
+        "texto": "De forma continua durante todo su ciclo de vida."
+      },
+      {
+        "id": "4",
+        "texto": "A partir del primer incidente que afecte a un usuario."
+      },
+      {
+        "id": "5",
+        "texto": "Solo durante el diseño y antes de iniciar el entrenamiento."
+      }
+    ],
+    "opcion_correcta_id": "3",
+    "pagina_enunciado": 75,
+    "pagina_respuesta": 75
+  },
+  {
+    "id": "roboetica-04-015",
+    "capitulo": 4,
+    "enunciado": "¿Qué requisito de las Directrices éticas para una IA confiable incluye preparar planes alternativos y controles reproducibles para afrontar fallos técnicos?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Bienestar social y ambiental."
+      },
+      {
+        "id": "2",
+        "texto": "Privacidad y gobernanza de datos."
+      },
+      {
+        "id": "3",
+        "texto": "Acción y supervisión humana."
+      },
+      {
+        "id": "4",
+        "texto": "Robustez técnica y seguridad."
+      },
+      {
+        "id": "5",
+        "texto": "Transparencia."
+      }
+    ],
+    "opcion_correcta_id": "4",
+    "pagina_enunciado": 75,
+    "pagina_respuesta": 76
+  },
+  {
+    "id": "roboetica-04-016",
+    "capitulo": 4,
+    "enunciado": "¿Qué requisito de las Directrices éticas para una IA confiable exige que las personas afectadas conserven el control sobre sus propios datos y que se protejan la calidad y la integridad de esos datos?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Acción y supervisión humana."
+      },
+      {
+        "id": "2",
+        "texto": "Diversidad, no discriminación y equidad."
+      },
+      {
+        "id": "3",
+        "texto": "Transparencia."
+      },
+      {
+        "id": "4",
+        "texto": "Bienestar social y ambiental."
+      },
+      {
+        "id": "5",
+        "texto": "Privacidad y gobernanza de datos."
+      }
+    ],
+    "opcion_correcta_id": "5",
+    "pagina_enunciado": 76,
+    "pagina_respuesta": 76
+  },
+  {
+    "id": "roboetica-04-017",
+    "capitulo": 4,
+    "enunciado": "Un equipo revisa que su sistema sea accesible para usuarios con distintas capacidades y que no reproduzca prejuicios en los datos ni en sus resultados. ¿Qué requisito de las Directrices éticas para una IA confiable aborda, según el capítulo 4?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Robustez técnica y seguridad."
+      },
+      {
+        "id": "2",
+        "texto": "Diversidad, no discriminación y equidad."
+      },
+      {
+        "id": "3",
+        "texto": "Responsabilidad."
+      },
+      {
+        "id": "4",
+        "texto": "Privacidad y gobernanza de datos."
+      },
+      {
+        "id": "5",
+        "texto": "Transparencia."
+      }
+    ],
+    "opcion_correcta_id": "2",
+    "pagina_enunciado": 76,
+    "pagina_respuesta": 76
+  },
+  {
+    "id": "roboetica-04-018",
+    "capitulo": 4,
+    "enunciado": "¿A qué decisiones busca aportar apoyo el informe del Consejo Nacional Sueco de Ética Médica recogido en el capítulo 4?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "A las relativas a la certificación de herramientas de traducción automática."
+      },
+      {
+        "id": "2",
+        "texto": "A las relativas al uso de robots y monitorización en la atención a personas mayores."
+      },
+      {
+        "id": "3",
+        "texto": "A las relativas a la introducción de robots en las líneas de montaje."
+      },
+      {
+        "id": "4",
+        "texto": "A las relativas a la aprobación de sistemas de conducción automatizada."
+      },
+      {
+        "id": "5",
+        "texto": "A las relativas a los principios deontológicos de la ingeniería de software."
+      }
+    ],
+    "opcion_correcta_id": "2",
+    "pagina_enunciado": 78,
+    "pagina_respuesta": 78
+  },
+  {
+    "id": "roboetica-04-019",
+    "capitulo": 4,
+    "enunciado": "¿Qué pareja de derechos novedosos destaca el informe del Instituto Rathenau que recoge el manual?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "El derecho a elegir un vehículo autónomo y el derecho a conocer su modo de conducción."
+      },
+      {
+        "id": "2",
+        "texto": "El derecho a conservar las grabaciones de un robot y el derecho a acceder a su código fuente."
+      },
+      {
+        "id": "3",
+        "texto": "El derecho a utilizar servicios digitales y el derecho a publicar sus especificaciones."
+      },
+      {
+        "id": "4",
+        "texto": "El derecho a no ser medido, analizado o entrenado y el derecho a un contacto humano significativo."
+      },
+      {
+        "id": "5",
+        "texto": "El derecho a la portabilidad de datos y el derecho a exigir el borrado de una cuenta."
+      }
+    ],
+    "opcion_correcta_id": "4",
+    "pagina_enunciado": 79,
+    "pagina_respuesta": 79
+  },
+  {
+    "id": "roboetica-04-020",
+    "capitulo": 4,
+    "enunciado": "En el ejemplo de Herbie del relato «Mentiroso», ¿qué valor identifica el manual como amenazado por la conducta del robot?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "La independencia."
+      },
+      {
+        "id": "2",
+        "texto": "La equidad."
+      },
+      {
+        "id": "3",
+        "texto": "La privacidad."
+      },
+      {
+        "id": "4",
+        "texto": "La sostenibilidad."
+      },
+      {
+        "id": "5",
+        "texto": "La honestidad."
+      }
+    ],
+    "opcion_correcta_id": "5",
+    "pagina_enunciado": 85,
+    "pagina_respuesta": 85
+  }
+]

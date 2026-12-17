@@ -1,0 +1,602 @@
+[
+  {
+    "id": "roboetica-01-001",
+    "capitulo": 1,
+    "enunciado": "¿Qué aportación de George Boole en 1854 presenta el manual como antecedente de la inteligencia artificial?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Un método para propagar errores en redes neuronales."
+      },
+      {
+        "id": "2",
+        "texto": "Un sistema algebraico basado en el código binario."
+      },
+      {
+        "id": "3",
+        "texto": "Una prueba conversacional para evaluar la inteligencia de una máquina."
+      },
+      {
+        "id": "4",
+        "texto": "Un modelo de máquina que lee y escribe símbolos en una cinta."
+      },
+      {
+        "id": "5",
+        "texto": "Un algoritmo de optimización basado en la selección de soluciones."
+      }
+    ],
+    "opcion_correcta_id": "2",
+    "pagina_enunciado": 12,
+    "pagina_respuesta": 12
+  },
+  {
+    "id": "roboetica-01-002",
+    "capitulo": 1,
+    "enunciado": "En el objetivo del capítulo 1, ¿qué exigencia de sentido se vincula con el mundo social?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "La verdad."
+      },
+      {
+        "id": "2",
+        "texto": "La eficiencia."
+      },
+      {
+        "id": "3",
+        "texto": "La precisión."
+      },
+      {
+        "id": "4",
+        "texto": "La justicia."
+      },
+      {
+        "id": "5",
+        "texto": "La personalidad."
+      }
+    ],
+    "opcion_correcta_id": "4",
+    "pagina_enunciado": 7,
+    "pagina_respuesta": 7
+  },
+  {
+    "id": "roboetica-01-003",
+    "capitulo": 1,
+    "enunciado": "Entre las tres motivaciones para adoptar la IA que el capítulo 1 recoge del Global Digital Trust Insights Survey 2021, ¿cuál obtiene el porcentaje más alto?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Hacer las cosas con mayor rapidez y eficiencia."
+      },
+      {
+        "id": "2",
+        "texto": "Adquirir nuevas capacidades para competir."
+      },
+      {
+        "id": "3",
+        "texto": "Anticipar los cambios normativos del mercado."
+      },
+      {
+        "id": "4",
+        "texto": "Acelerar la digitalización para afrontar la crisis."
+      },
+      {
+        "id": "5",
+        "texto": "Reducir los costes de producción, gestión y distribución."
+      }
+    ],
+    "opcion_correcta_id": "5",
+    "pagina_enunciado": 8,
+    "pagina_respuesta": 8
+  },
+  {
+    "id": "roboetica-01-004",
+    "capitulo": 1,
+    "enunciado": "¿Qué trabajo cita el manual como ejemplo de una síntesis de investigación generada por una máquina?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Una revisión de las técnicas de fabricación de cámaras digitales."
+      },
+      {
+        "id": "2",
+        "texto": "Una revisión de la investigación sobre baterías de ion de litio."
+      },
+      {
+        "id": "3",
+        "texto": "Una síntesis de los estudios sobre redes de representación parlamentaria."
+      },
+      {
+        "id": "4",
+        "texto": "Una síntesis de los avances en la producción de obras literarias."
+      },
+      {
+        "id": "5",
+        "texto": "Una revisión de los resultados de encuestas sobre confianza política."
+      }
+    ],
+    "opcion_correcta_id": "2",
+    "pagina_enunciado": 9,
+    "pagina_respuesta": 9
+  },
+  {
+    "id": "roboetica-01-005",
+    "capitulo": 1,
+    "enunciado": "¿Qué caracteriza al algoritmo en la acepción tradicional que recoge el manual al hablar de al-Jwārizmī?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Una serie indefinida de ensayos que se detiene por azar."
+      },
+      {
+        "id": "2",
+        "texto": "Una secuencia ordenada y finita de operaciones para resolver un problema."
+      },
+      {
+        "id": "3",
+        "texto": "Una estimación estadística que cambia con cada nuevo dato."
+      },
+      {
+        "id": "4",
+        "texto": "Un repertorio de resultados entre los que se elige por semejanza."
+      },
+      {
+        "id": "5",
+        "texto": "Una colección de datos cuya interpretación depende de quien la consulta."
+      }
+    ],
+    "opcion_correcta_id": "2",
+    "pagina_enunciado": 10,
+    "pagina_respuesta": 10
+  },
+  {
+    "id": "roboetica-01-006",
+    "capitulo": 1,
+    "enunciado": "¿Para qué empleó Ada Lovelace los números de Bernoulli en la aportación descrita por el manual?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Para establecer cómo se combinarían los símbolos de un álgebra binaria."
+      },
+      {
+        "id": "2",
+        "texto": "Para estimar la capacidad de memoria que requería la máquina de Turing."
+      },
+      {
+        "id": "3",
+        "texto": "Para formular un criterio de reconocimiento de patrones en una red neuronal."
+      },
+      {
+        "id": "4",
+        "texto": "Para diagramar las operaciones que la máquina de Babbage debía ejecutar para calcularlos."
+      },
+      {
+        "id": "5",
+        "texto": "Para diseñar la codificación de las tarjetas de un telar automático."
+      }
+    ],
+    "opcion_correcta_id": "4",
+    "pagina_enunciado": 11,
+    "pagina_respuesta": 11
+  },
+  {
+    "id": "roboetica-01-007",
+    "capitulo": 1,
+    "enunciado": "Al describir la aportación de Lovelace, ¿cómo caracteriza el manual una subrutina?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Como un segmento del programa que puede invocarse durante el proceso."
+      },
+      {
+        "id": "2",
+        "texto": "Como un registro que conserva el resultado final del cálculo."
+      },
+      {
+        "id": "3",
+        "texto": "Como un grupo de instrucciones que se repite de forma sucesiva."
+      },
+      {
+        "id": "4",
+        "texto": "Como una tabla de resultados calculados antes de ejecutar el programa."
+      },
+      {
+        "id": "5",
+        "texto": "Como una secuencia que solo se ejecuta al arrancar la máquina."
+      }
+    ],
+    "opcion_correcta_id": "1",
+    "pagina_enunciado": 11,
+    "pagina_respuesta": 11
+  },
+  {
+    "id": "roboetica-01-008",
+    "capitulo": 1,
+    "enunciado": "¿Qué estrategia de diseño propuso Turing en 1950 para conseguir máquinas capaces de aprender?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Reproducir el habla adulta mediante un catálogo cerrado de respuestas."
+      },
+      {
+        "id": "2",
+        "texto": "Limitar la máquina a las inferencias previstas en una teoría formal completa."
+      },
+      {
+        "id": "3",
+        "texto": "Programar de entrada las capacidades intelectuales de un adulto."
+      },
+      {
+        "id": "4",
+        "texto": "Introducir en la máquina una copia exhaustiva del conocimiento de un especialista."
+      },
+      {
+        "id": "5",
+        "texto": "Emular la capacidad de aprendizaje de un niño con una máquina relativamente simple."
+      }
+    ],
+    "opcion_correcta_id": "5",
+    "pagina_enunciado": 12,
+    "pagina_respuesta": 12
+  },
+  {
+    "id": "roboetica-01-009",
+    "capitulo": 1,
+    "enunciado": "¿Qué problema se abordó en uno de los trabajos sobre máquinas que aprenden presentados en Los Ángeles en 1955?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "La construcción de un catálogo lógico exhaustivo de conceptos."
+      },
+      {
+        "id": "2",
+        "texto": "El diseño de un diálogo para evaluar si una máquina parece humana."
+      },
+      {
+        "id": "3",
+        "texto": "El ajuste de las conexiones de una red neuronal para reconocer y aprender patrones."
+      },
+      {
+        "id": "4",
+        "texto": "La elección de una notación binaria para representar datos en una computadora."
+      },
+      {
+        "id": "5",
+        "texto": "La formulación de criterios para seleccionar programas por su rendimiento."
+      }
+    ],
+    "opcion_correcta_id": "3",
+    "pagina_enunciado": 12,
+    "pagina_respuesta": 12
+  },
+  {
+    "id": "roboetica-01-010",
+    "capitulo": 1,
+    "enunciado": "¿Cómo explica el modelo conexionista el surgimiento de la inteligencia?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Mediante un repertorio de reglas que asigna una respuesta a cada situación prevista."
+      },
+      {
+        "id": "2",
+        "texto": "Mediante inferencias lógicas sobre representaciones abstractas del mundo."
+      },
+      {
+        "id": "3",
+        "texto": "Mediante la selección y replicación de las soluciones más eficaces."
+      },
+      {
+        "id": "4",
+        "texto": "Mediante la recuperación de casos anteriores y la adaptación de sus soluciones."
+      },
+      {
+        "id": "5",
+        "texto": "Mediante la actividad distribuida de unidades interconectadas que procesan datos en paralelo."
+      }
+    ],
+    "opcion_correcta_id": "5",
+    "pagina_enunciado": 13,
+    "pagina_respuesta": 13
+  },
+  {
+    "id": "roboetica-01-011",
+    "capitulo": 1,
+    "enunciado": "En la distinción atribuida a John Searle, ¿qué función caracteriza a la IA débil?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Tomar decisiones propias ante problemas de cualquier ámbito."
+      },
+      {
+        "id": "2",
+        "texto": "Ayudar a las personas a resolver tareas concretas."
+      },
+      {
+        "id": "3",
+        "texto": "Superar la inteligencia humana en términos generales."
+      },
+      {
+        "id": "4",
+        "texto": "Adaptarse a distintos contextos y pensar de forma autónoma como un ser humano."
+      },
+      {
+        "id": "5",
+        "texto": "Desarrollar una inteligencia general a partir de sus propios fines."
+      }
+    ],
+    "opcion_correcta_id": "2",
+    "pagina_enunciado": 13,
+    "pagina_respuesta": 13
+  },
+  {
+    "id": "roboetica-01-012",
+    "capitulo": 1,
+    "enunciado": "Según el capítulo 1, ¿qué objeción plantean a los modelos de IA las críticas centradas en la corporeidad?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "La semejanza con el cerebro basta para dotar de significado a los símbolos."
+      },
+      {
+        "id": "2",
+        "texto": "El contacto con el entorno impide formular representaciones abstractas."
+      },
+      {
+        "id": "3",
+        "texto": "Una red con unidades paralelas necesita interpretar todos los datos como instrucciones."
+      },
+      {
+        "id": "4",
+        "texto": "Sin interacción con el entorno, las representaciones abstractas carecen de contenido semántico para el programa."
+      },
+      {
+        "id": "5",
+        "texto": "La interacción con el entorno limita el aprendizaje a las reglas ya programadas."
+      }
+    ],
+    "opcion_correcta_id": "4",
+    "pagina_enunciado": 14,
+    "pagina_respuesta": 14
+  },
+  {
+    "id": "roboetica-01-013",
+    "capitulo": 1,
+    "enunciado": "En la descripción del algoritmo de retropropagación, ¿para qué se emplea el descenso por gradiente?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Para escoger qué registros se conservarán en la base de entrenamiento."
+      },
+      {
+        "id": "2",
+        "texto": "Para sustituir la transformación de datos por una búsqueda de ejemplos similares."
+      },
+      {
+        "id": "3",
+        "texto": "Para ajustar los pesos de las conexiones y reducir los errores de clasificación."
+      },
+      {
+        "id": "4",
+        "texto": "Para incorporar nuevas capas hasta reproducir la profundidad del conjunto de datos."
+      },
+      {
+        "id": "5",
+        "texto": "Para fijar el número de nodos de salida antes de ver los datos."
+      }
+    ],
+    "opcion_correcta_id": "3",
+    "pagina_enunciado": 15,
+    "pagina_respuesta": 15
+  },
+  {
+    "id": "roboetica-01-014",
+    "capitulo": 1,
+    "enunciado": "¿Con qué dos disciplinas converge la inteligencia artificial en lo que el capítulo 1 denomina su segunda era?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Con la robótica del desarrollo y la lógica difusa."
+      },
+      {
+        "id": "2",
+        "texto": "Con la ingeniería de software y el diseño de interfaces."
+      },
+      {
+        "id": "3",
+        "texto": "Con la informática cuántica y la criptografía."
+      },
+      {
+        "id": "4",
+        "texto": "Con las neurociencias y la teoría de juegos."
+      },
+      {
+        "id": "5",
+        "texto": "Con el Internet de las Cosas y el big data."
+      }
+    ],
+    "opcion_correcta_id": "5",
+    "pagina_enunciado": 16,
+    "pagina_respuesta": 16
+  },
+  {
+    "id": "roboetica-01-015",
+    "capitulo": 1,
+    "enunciado": "¿Cómo se relacionan el aprendizaje profundo y el aprendizaje automático en la clasificación del capítulo 1?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "El aprendizaje automático es un subconjunto del aprendizaje profundo."
+      },
+      {
+        "id": "2",
+        "texto": "El aprendizaje profundo es un subconjunto del aprendizaje automático."
+      },
+      {
+        "id": "3",
+        "texto": "El aprendizaje profundo es un subtipo de programación mediante reglas fijas."
+      },
+      {
+        "id": "4",
+        "texto": "Son dos términos equivalentes para cualquier forma de aprendizaje de las máquinas."
+      },
+      {
+        "id": "5",
+        "texto": "Son dos grupos independientes que se distinguen por el tipo de hardware."
+      }
+    ],
+    "opcion_correcta_id": "2",
+    "pagina_enunciado": 17,
+    "pagina_respuesta": 17
+  },
+  {
+    "id": "roboetica-01-016",
+    "capitulo": 1,
+    "enunciado": "¿Qué designa la hiperconectividad digital en la explicación del flujo de datos que alimenta la IA?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "La comunicación constante de las personas con otras personas, objetos o procesos mediante dispositivos digitales."
+      },
+      {
+        "id": "2",
+        "texto": "La clasificación automática de contenidos mediante redes neuronales profundas."
+      },
+      {
+        "id": "3",
+        "texto": "La conversión de experiencias sociales en datos y metadatos en línea."
+      },
+      {
+        "id": "4",
+        "texto": "La transmisión de datos entre ordenadores de un único centro de cálculo."
+      },
+      {
+        "id": "5",
+        "texto": "El almacenamiento de grandes colecciones de datos para analizarlas posteriormente."
+      }
+    ],
+    "opcion_correcta_id": "1",
+    "pagina_enunciado": 18,
+    "pagina_respuesta": 18
+  },
+  {
+    "id": "roboetica-01-017",
+    "capitulo": 1,
+    "enunciado": "En la caracterización tomada de Habermas, ¿qué forma parte del mundo subjetivo?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Las normas públicas que coordinan acciones entre instituciones."
+      },
+      {
+        "id": "2",
+        "texto": "Las entidades sobre las que se pueden formular enunciados verdaderos."
+      },
+      {
+        "id": "3",
+        "texto": "Las relaciones interpersonales reguladas legítimamente."
+      },
+      {
+        "id": "4",
+        "texto": "Los protocolos para contrastar mediciones en una investigación."
+      },
+      {
+        "id": "5",
+        "texto": "Las vivencias íntimas y las experiencias corporales propias."
+      }
+    ],
+    "opcion_correcta_id": "5",
+    "pagina_enunciado": 19,
+    "pagina_respuesta": 19
+  },
+  {
+    "id": "roboetica-01-018",
+    "capitulo": 1,
+    "enunciado": "¿Qué consecuencia directa para una persona ilustra el manual al hablar del uso de datos sin distinguir su procedencia?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Que se reduzca el número de servicios ofrecidos por una entidad financiera."
+      },
+      {
+        "id": "2",
+        "texto": "Que se dificulte el intercambio de bases de datos entre organismos."
+      },
+      {
+        "id": "3",
+        "texto": "Que los comercios publiquen las condiciones generales de sus contratos."
+      },
+      {
+        "id": "4",
+        "texto": "Que el perfil digital reduzca sus posibilidades de obtener un empleo, un seguro o un préstamo."
+      },
+      {
+        "id": "5",
+        "texto": "Que la persona deba aprender a programar para interpretar sus propios datos."
+      }
+    ],
+    "opcion_correcta_id": "4",
+    "pagina_enunciado": 20,
+    "pagina_respuesta": 20
+  },
+  {
+    "id": "roboetica-01-019",
+    "capitulo": 1,
+    "enunciado": "En el contraste kantiano que usa el manual para criticar la cosificación, ¿qué condición reconoce a las personas?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Son fines en sí mismas y poseen dignidad."
+      },
+      {
+        "id": "2",
+        "texto": "Su valor equivale al precio que otros están dispuestos a pagar."
+      },
+      {
+        "id": "3",
+        "texto": "Su valor depende de cuántos datos pueden generar."
+      },
+      {
+        "id": "4",
+        "texto": "Su dignidad se adquiere cuando su utilidad puede medirse."
+      },
+      {
+        "id": "5",
+        "texto": "Su condición moral deriva del reconocimiento de una mayoría."
+      }
+    ],
+    "opcion_correcta_id": "1",
+    "pagina_enunciado": 21,
+    "pagina_respuesta": 21
+  },
+  {
+    "id": "roboetica-01-020",
+    "capitulo": 1,
+    "enunciado": "Según el capítulo 1, ¿qué objeción ilustra Searle con el experimento de la habitación china?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Que responder en otra lengua exige usar redes con más de una capa."
+      },
+      {
+        "id": "2",
+        "texto": "Que seguir reglas para manipular símbolos puede producir respuestas sin comprender su significado."
+      },
+      {
+        "id": "3",
+        "texto": "Que los errores de traducción se explican por una falta de memoria de almacenamiento."
+      },
+      {
+        "id": "4",
+        "texto": "Que un sistema de reglas no puede producir una respuesta gramaticalmente correcta."
+      },
+      {
+        "id": "5",
+        "texto": "Que comprender el significado de una expresión depende de identificar a su hablante."
+      }
+    ],
+    "opcion_correcta_id": "2",
+    "pagina_enunciado": 22,
+    "pagina_respuesta": 22
+  }
+]

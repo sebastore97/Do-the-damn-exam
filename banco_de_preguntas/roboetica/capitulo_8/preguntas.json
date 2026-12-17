@@ -1,0 +1,602 @@
+[
+  {
+    "id": "roboetica-08-001",
+    "capitulo": 8,
+    "enunciado": "¿Qué finalidad atribuye el capítulo 8 a la bioetificación del ámbito sanitario?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Comparar métodos de deliberación en los que participan directamente los afectados."
+      },
+      {
+        "id": "2",
+        "texto": "Medir la eficiencia de los servicios para asignar el presupuesto del próximo ejercicio."
+      },
+      {
+        "id": "3",
+        "texto": "Determinar qué se considera moralmente válido a partir de datos sobre los usuarios, mediante un criterio utilitarista."
+      },
+      {
+        "id": "4",
+        "texto": "Diseñar planes de formación para mejorar la competencia digital en los hospitales."
+      },
+      {
+        "id": "5",
+        "texto": "Trazar el historial de accesos a los registros de los pacientes mediante un sistema compartido."
+      }
+    ],
+    "opcion_correcta_id": "3",
+    "pagina_enunciado": 157,
+    "pagina_respuesta": 157
+  },
+  {
+    "id": "roboetica-08-002",
+    "capitulo": 8,
+    "enunciado": "¿Cómo caracteriza la salud móvil el Libro Verde de la Comisión Europea que cita el capítulo 8?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Como la creación de modelos virtuales para simular los presupuestos sanitarios."
+      },
+      {
+        "id": "2",
+        "texto": "Como la automatización completa de la asistencia mediante robots instalados en hospitales."
+      },
+      {
+        "id": "3",
+        "texto": "Como la práctica médica y de salud pública apoyada por dispositivos móviles o inalámbricos."
+      },
+      {
+        "id": "4",
+        "texto": "Como la conversión de todos los historiales en bases de datos de una sola institución."
+      },
+      {
+        "id": "5",
+        "texto": "Como el intercambio de expedientes clínicos sin participación de los usuarios."
+      }
+    ],
+    "opcion_correcta_id": "3",
+    "pagina_enunciado": 158,
+    "pagina_respuesta": 158
+  },
+  {
+    "id": "roboetica-08-003",
+    "capitulo": 8,
+    "enunciado": "¿Qué herramienta cita el manual como ejemplo de procesamiento conjunto de historiales estructurados y notas clínicas no estructuradas?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Apixio."
+      },
+      {
+        "id": "2",
+        "texto": "HumanaBrain."
+      },
+      {
+        "id": "3",
+        "texto": "Mendelian."
+      },
+      {
+        "id": "4",
+        "texto": "Alastria."
+      },
+      {
+        "id": "5",
+        "texto": "Savana."
+      }
+    ],
+    "opcion_correcta_id": "1",
+    "pagina_enunciado": 159,
+    "pagina_respuesta": 159
+  },
+  {
+    "id": "roboetica-08-004",
+    "capitulo": 8,
+    "enunciado": "¿Qué función atribuye el capítulo 8 a HumanaBrain?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "El rastreo de genes candidatos en bases de datos de enfermedades raras."
+      },
+      {
+        "id": "2",
+        "texto": "La creación de registros hospitalarios compartidos entre pares."
+      },
+      {
+        "id": "3",
+        "texto": "La comunicación directa y personalizada con el paciente crónico, apoyada en el análisis de datos en tiempo real."
+      },
+      {
+        "id": "4",
+        "texto": "La predicción de gastos a partir del procesamiento de notas clínicas y recetas."
+      },
+      {
+        "id": "5",
+        "texto": "La monitorización del consumo energético del hospital."
+      }
+    ],
+    "opcion_correcta_id": "3",
+    "pagina_enunciado": 159,
+    "pagina_respuesta": 160
+  },
+  {
+    "id": "roboetica-08-005",
+    "capitulo": 8,
+    "enunciado": "En el ejemplo de buen gobierno sanitario, ¿qué información sobre su historial podría consultar un usuario gracias a un registro trazable basado en cadena de bloques?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Cuánto aumentará la exactitud clínica del próximo modelo predictivo."
+      },
+      {
+        "id": "2",
+        "texto": "Qué decisiones de su médico fueron aceptadas en deliberación por todos los pacientes."
+      },
+      {
+        "id": "3",
+        "texto": "Quién accedió a su historial y quién es autor de cada registro."
+      },
+      {
+        "id": "4",
+        "texto": "Qué tratamiento dará el mejor resultado en el futuro."
+      },
+      {
+        "id": "5",
+        "texto": "Qué personas presentan diagnósticos similares al suyo en el hospital."
+      }
+    ],
+    "opcion_correcta_id": "3",
+    "pagina_enunciado": 160,
+    "pagina_respuesta": 160
+  },
+  {
+    "id": "roboetica-08-006",
+    "capitulo": 8,
+    "enunciado": "¿Por qué toma el capítulo 8 las ciudades inteligentes como referencia para orientar el diseño del Hospital 4.0?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Porque los hospitales deben gestionar todos los servicios municipales del entorno."
+      },
+      {
+        "id": "2",
+        "texto": "Porque los centros sanitarios se vinculan a espacios urbanos y funcionan internamente de forma similar a pequeñas ciudades."
+      },
+      {
+        "id": "3",
+        "texto": "Porque los seis ejes de una ciudad inteligente se limitan a servicios asistenciales."
+      },
+      {
+        "id": "4",
+        "texto": "Porque la digitalización hospitalaria solo puede ejecutarse fuera de los centros sanitarios."
+      },
+      {
+        "id": "5",
+        "texto": "Porque la infraestructura hospitalaria puede reemplazar por completo a la urbana."
+      }
+    ],
+    "opcion_correcta_id": "2",
+    "pagina_enunciado": 160,
+    "pagina_respuesta": 161
+  },
+  {
+    "id": "roboetica-08-007",
+    "capitulo": 8,
+    "enunciado": "Un hospital digitaliza el seguimiento de sus compras, del flujo de suministros y del uso de medicamentos para mejorar la gestión de recursos. ¿Qué dimensión del Hospital 4.0 describe el caso?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Smart Governance."
+      },
+      {
+        "id": "2",
+        "texto": "Smart People."
+      },
+      {
+        "id": "3",
+        "texto": "Smart Environment."
+      },
+      {
+        "id": "4",
+        "texto": "Smart Economy."
+      },
+      {
+        "id": "5",
+        "texto": "Smart Mobility."
+      }
+    ],
+    "opcion_correcta_id": "4",
+    "pagina_enunciado": 161,
+    "pagina_respuesta": 161
+  },
+  {
+    "id": "roboetica-08-008",
+    "capitulo": 8,
+    "enunciado": "¿Qué objetivo se vincula al eje Smart Environment en el diseño del Hospital 4.0?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Planificar y monitorizar residuos, gasto energético y contaminación."
+      },
+      {
+        "id": "2",
+        "texto": "Optimizar la compra de medicamentos conforme al presupuesto."
+      },
+      {
+        "id": "3",
+        "texto": "Establecer fórmulas de participación en el gobierno hospitalario."
+      },
+      {
+        "id": "4",
+        "texto": "Formar al personal y a los usuarios en competencias digitales."
+      },
+      {
+        "id": "5",
+        "texto": "Organizar los traslados en transporte público al centro."
+      }
+    ],
+    "opcion_correcta_id": "1",
+    "pagina_enunciado": 161,
+    "pagina_respuesta": 161
+  },
+  {
+    "id": "roboetica-08-009",
+    "capitulo": 8,
+    "enunciado": "Según el capítulo 8, ¿qué desplazamientos abarca el eje Smart Mobility del Hospital 4.0?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "El transporte vinculado al hospital y los desplazamientos que ocurren dentro del centro."
+      },
+      {
+        "id": "2",
+        "texto": "El diseño de servicios públicos de alerta médica en el hogar."
+      },
+      {
+        "id": "3",
+        "texto": "La comunicación remota entre sanitarios y pacientes."
+      },
+      {
+        "id": "4",
+        "texto": "La formación digital de profesionales y usuarios que acuden al hospital."
+      },
+      {
+        "id": "5",
+        "texto": "La adquisición y la trazabilidad de los suministros sanitarios."
+      }
+    ],
+    "opcion_correcta_id": "1",
+    "pagina_enunciado": 162,
+    "pagina_respuesta": 162
+  },
+  {
+    "id": "roboetica-08-010",
+    "capitulo": 8,
+    "enunciado": "¿Qué acción encaja en el eje Smart People descrito para la transformación del Hospital 4.0?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Digitalizar los recorridos de proveedores dentro del centro."
+      },
+      {
+        "id": "2",
+        "texto": "Ofrecer formación digital a las personas vinculadas con el hospital."
+      },
+      {
+        "id": "3",
+        "texto": "Controlar el gasto energético de los edificios mediante sensores."
+      },
+      {
+        "id": "4",
+        "texto": "Modificar el sistema de compras de productos sanitarios."
+      },
+      {
+        "id": "5",
+        "texto": "Incorporar chatbots para gestionar emergencias sanitarias."
+      }
+    ],
+    "opcion_correcta_id": "2",
+    "pagina_enunciado": 162,
+    "pagina_respuesta": 162
+  },
+  {
+    "id": "roboetica-08-011",
+    "capitulo": 8,
+    "enunciado": "¿Qué tipo de perjuicio atribuye el manual a la publicidad digital individualizada al tratar la no maleficencia?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Puede reducir la capacidad de los hospitales para medir su consumo energético."
+      },
+      {
+        "id": "2",
+        "texto": "Puede convertir en obligatoria la participación en programas de monitorización clínica."
+      },
+      {
+        "id": "3",
+        "texto": "Puede excluir automáticamente a pacientes de un registro clínico compartido."
+      },
+      {
+        "id": "4",
+        "texto": "Puede intensificar conductas adictivas o favorecer recaídas en personas vulnerables."
+      },
+      {
+        "id": "5",
+        "texto": "Puede impedir que el personal sanitario conozca quién escribió cada entrada de un historial."
+      }
+    ],
+    "opcion_correcta_id": "4",
+    "pagina_enunciado": 164,
+    "pagina_respuesta": 164
+  },
+  {
+    "id": "roboetica-08-012",
+    "capitulo": 8,
+    "enunciado": "¿Qué riesgo para la justicia clínica identifica el manual al tratar el uso de algoritmos en listas de espera y otros procesos de asignación?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Que los sistemas den a todos los centros acceso simultáneo a la información estadística."
+      },
+      {
+        "id": "2",
+        "texto": "Que el historial clínico permita verificar quién registró cada decisión."
+      },
+      {
+        "id": "3",
+        "texto": "Que la mayor precisión diagnóstica genere más demanda de aplicaciones móviles."
+      },
+      {
+        "id": "4",
+        "texto": "Que los sesgos favorezcan injustamente a determinados grupos al distribuir recursos escasos."
+      },
+      {
+        "id": "5",
+        "texto": "Que los procedimientos hagan visibles los criterios de priorización debatidos por el personal."
+      }
+    ],
+    "opcion_correcta_id": "4",
+    "pagina_enunciado": 164,
+    "pagina_respuesta": 165
+  },
+  {
+    "id": "roboetica-08-013",
+    "capitulo": 8,
+    "enunciado": "¿Cómo afecta a la autonomía del paciente la burbuja de filtro que el capítulo 8 vincula con la personalización digital?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Garantiza que cada recomendación refleje una decisión consciente del usuario."
+      },
+      {
+        "id": "2",
+        "texto": "Reduce la variedad de información que la persona encuentra y limita su comprensión del entorno."
+      },
+      {
+        "id": "3",
+        "texto": "Separa los datos clínicos de sus preferencias y amplía necesariamente las fuentes consultadas."
+      },
+      {
+        "id": "4",
+        "texto": "Impide predecir la conducta porque el entorno informativo es igual para todos."
+      },
+      {
+        "id": "5",
+        "texto": "Permite a la persona controlar por completo los criterios que organizan la información."
+      }
+    ],
+    "opcion_correcta_id": "2",
+    "pagina_enunciado": 165,
+    "pagina_respuesta": 165
+  },
+  {
+    "id": "roboetica-08-014",
+    "capitulo": 8,
+    "enunciado": "¿En qué consiste el paternalismo algorítmico que describe el manual en el ámbito asistencial?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "En distribuir el acceso a la tecnología entre todos los centros sanitarios."
+      },
+      {
+        "id": "2",
+        "texto": "En permitir que el paciente corrija los datos que emplea un sistema antes de decidir."
+      },
+      {
+        "id": "3",
+        "texto": "En informar a los grupos afectados de los argumentos que sustentan el diseño."
+      },
+      {
+        "id": "4",
+        "texto": "En ampliar la información del paciente para que pueda decidir con independencia."
+      },
+      {
+        "id": "5",
+        "texto": "En delegar decisiones en algoritmos por su supuesta superioridad analítica, con pérdida de autonomía de personas y profesionales."
+      }
+    ],
+    "opcion_correcta_id": "5",
+    "pagina_enunciado": 165,
+    "pagina_respuesta": 165
+  },
+  {
+    "id": "roboetica-08-015",
+    "capitulo": 8,
+    "enunciado": "¿Con qué finalidad se cita BIO-ORACLE en el capítulo 8?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Ayudar al tratamiento de conflictos bioéticos en la práctica clínica mediante datos masivos y minería de datos."
+      },
+      {
+        "id": "2",
+        "texto": "Comunicar en tiempo real los movimientos de ambulancias a toda la red hospitalaria."
+      },
+      {
+        "id": "3",
+        "texto": "Localizar el gen probablemente causal de enfermedades raras."
+      },
+      {
+        "id": "4",
+        "texto": "Controlar los accesos a cada entrada del historial clínico mediante cadena de bloques."
+      },
+      {
+        "id": "5",
+        "texto": "Predecir el consumo de energía en los centros de atención."
+      }
+    ],
+    "opcion_correcta_id": "1",
+    "pagina_enunciado": 166,
+    "pagina_respuesta": 166
+  },
+  {
+    "id": "roboetica-08-016",
+    "capitulo": 8,
+    "enunciado": "Ante un conflicto moral asistencial con varios cursos de acción, ¿dónde sitúa el manual el criterio para determinar qué decisión es justa?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "En reducir el conflicto a los dos cursos de acción contrapuestos más claros."
+      },
+      {
+        "id": "2",
+        "texto": "En aplicar la opción preferida por la mayoría de los implicados."
+      },
+      {
+        "id": "3",
+        "texto": "En elegir el curso que maximiza el beneficio agregado."
+      },
+      {
+        "id": "4",
+        "texto": "En adoptar el curso que concuerda con la práctica habitual del centro."
+      },
+      {
+        "id": "5",
+        "texto": "En las características del proceso seguido para elegir el curso de acción en ese caso."
+      }
+    ],
+    "opcion_correcta_id": "5",
+    "pagina_enunciado": 167,
+    "pagina_respuesta": 167
+  },
+  {
+    "id": "roboetica-08-017",
+    "capitulo": 8,
+    "enunciado": "¿Qué límite atribuye el capítulo 8 a la minería de datos al compararla con la deliberación bioética?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Puede detectar patrones de opinión y conducta, pero eso no permite identificar el consenso de los afectados."
+      },
+      {
+        "id": "2",
+        "texto": "Solo identifica el consenso cuando los datos de las preferencias se recogen fuera de línea."
+      },
+      {
+        "id": "3",
+        "texto": "Permite determinar el consenso de forma fiable si se incluyen suficientes registros."
+      },
+      {
+        "id": "4",
+        "texto": "Identifica el consenso mediante la preferencia más repetida, siempre que los datos sean anónimos."
+      },
+      {
+        "id": "5",
+        "texto": "Puede recoger razones compartidas, pero no detectar opiniones frecuentes."
+      }
+    ],
+    "opcion_correcta_id": "1",
+    "pagina_enunciado": 168,
+    "pagina_respuesta": 168
+  },
+  {
+    "id": "roboetica-08-018",
+    "capitulo": 8,
+    "enunciado": "Según el método deliberativo aplicado a la bioética clínica en el capítulo 8, ¿qué se hace con los cursos de acción extremos antes de debatir las alternativas restantes?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Se someten a la prueba de consistencia antes que las demás alternativas."
+      },
+      {
+        "id": "2",
+        "texto": "Se mantienen como únicas opciones para simplificar el conflicto."
+      },
+      {
+        "id": "3",
+        "texto": "Se descartan los extremos tanto por exceso como por defecto."
+      },
+      {
+        "id": "4",
+        "texto": "Se elige uno de los extremos para usarlo como solución preferente."
+      },
+      {
+        "id": "5",
+        "texto": "Se combinan los dos extremos y se adopta el resultado sin debate."
+      }
+    ],
+    "opcion_correcta_id": "3",
+    "pagina_enunciado": 170,
+    "pagina_respuesta": 170
+  },
+  {
+    "id": "roboetica-08-019",
+    "capitulo": 8,
+    "enunciado": "En el método deliberativo aplicado a la bioética clínica en el capítulo 8, ¿qué dimensiones incluye la prueba de consistencia del curso de acción óptimo?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Temporalidad, legalidad y publicidad."
+      },
+      {
+        "id": "2",
+        "texto": "Veracidad, inteligibilidad y rectitud."
+      },
+      {
+        "id": "3",
+        "texto": "Privacidad, seguridad y anonimato."
+      },
+      {
+        "id": "4",
+        "texto": "Eficiencia, rapidez y rentabilidad."
+      },
+      {
+        "id": "5",
+        "texto": "Accesibilidad, escalabilidad y predictibilidad."
+      }
+    ],
+    "opcion_correcta_id": "1",
+    "pagina_enunciado": 170,
+    "pagina_respuesta": 170
+  },
+  {
+    "id": "roboetica-08-020",
+    "capitulo": 8,
+    "enunciado": "¿Qué principio añade la práctica del capítulo 8 a los cuatro clásicos de la bioética al estudiar casos de digitalización sanitaria?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "La solidaridad."
+      },
+      {
+        "id": "2",
+        "texto": "La explicabilidad."
+      },
+      {
+        "id": "3",
+        "texto": "La sostenibilidad."
+      },
+      {
+        "id": "4",
+        "texto": "La precaución."
+      },
+      {
+        "id": "5",
+        "texto": "La reciprocidad."
+      }
+    ],
+    "opcion_correcta_id": "2",
+    "pagina_enunciado": 172,
+    "pagina_respuesta": 172
+  }
+]

@@ -1,0 +1,602 @@
+[
+  {
+    "id": "roboetica-07-001",
+    "capitulo": 7,
+    "enunciado": "¿Qué dos percepciones contrapuestas identifica el capítulo 7 en la opinión pública europea sobre la transformación digital de la política?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "La confianza en los gobernantes y el rechazo generalizado de cualquier herramienta de IA."
+      },
+      {
+        "id": "2",
+        "texto": "La adhesión a la democracia directa y la falta de interés por regular la digitalización."
+      },
+      {
+        "id": "3",
+        "texto": "La conformidad con los efectos de la digitalización y el deseo de abolir las elecciones."
+      },
+      {
+        "id": "4",
+        "texto": "La confianza en los partidos existentes y la preferencia por reducir el acceso a la información."
+      },
+      {
+        "id": "5",
+        "texto": "La desconfianza hacia las instituciones políticas y la fuerte confianza en la IA como posible solución."
+      }
+    ],
+    "opcion_correcta_id": "5",
+    "pagina_enunciado": 130,
+    "pagina_respuesta": 130
+  },
+  {
+    "id": "roboetica-07-002",
+    "capitulo": 7,
+    "enunciado": "¿Qué efecto atribuye el capítulo 7 a la distancia entre las promesas electorales y las expectativas ciudadanas?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "La disminución de la polarización por la convergencia de las ofertas electorales."
+      },
+      {
+        "id": "2",
+        "texto": "La consolidación de la confianza por la reducción de los compromisos de los partidos."
+      },
+      {
+        "id": "3",
+        "texto": "La incorporación automática de las demandas ausentes a los programas."
+      },
+      {
+        "id": "4",
+        "texto": "La mejora de la representación de las demandas ciudadanas."
+      },
+      {
+        "id": "5",
+        "texto": "El aumento de la desafección y de la desconfianza hacia los partidos."
+      }
+    ],
+    "opcion_correcta_id": "5",
+    "pagina_enunciado": 131,
+    "pagina_respuesta": 131
+  },
+  {
+    "id": "roboetica-07-003",
+    "capitulo": 7,
+    "enunciado": "¿En qué consiste la falta de ancho de banda cognitivo que el capítulo 7 atribuye a los representantes políticos?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "En la escasez de canales de transmisión para distribuir los resultados electorales."
+      },
+      {
+        "id": "2",
+        "texto": "En la dificultad para procesar toda la información disponible y aprovecharla al decidir."
+      },
+      {
+        "id": "3",
+        "texto": "En la imposibilidad jurídica de solicitar información sobre la actuación del gobierno."
+      },
+      {
+        "id": "4",
+        "texto": "En la falta de un sistema de voto electrónico capaz de manejar muchas sesiones."
+      },
+      {
+        "id": "5",
+        "texto": "En la dificultad para decidir cuándo debe renovarse el mandato de los representantes."
+      }
+    ],
+    "opcion_correcta_id": "2",
+    "pagina_enunciado": 132,
+    "pagina_respuesta": 132
+  },
+  {
+    "id": "roboetica-07-004",
+    "capitulo": 7,
+    "enunciado": "Según la presentación de la candidatura de Michihito Matsuda, ¿en qué se apoyaba su modelo de aprendizaje automático para decidir sobre propuestas políticas?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "En el historial de votaciones de un único representante considerado ejemplar."
+      },
+      {
+        "id": "2",
+        "texto": "En prioridades deducidas de una ideología declarada antes de la campaña."
+      },
+      {
+        "id": "3",
+        "texto": "En acuerdos privados con grupos elegidos por su experiencia previa en el gobierno."
+      },
+      {
+        "id": "4",
+        "texto": "En instrucciones fijadas por los responsables de cada fuerza política del distrito."
+      },
+      {
+        "id": "5",
+        "texto": "En datos cuantificables y análisis estadísticos de las propuestas, las peticiones y sus efectos."
+      }
+    ],
+    "opcion_correcta_id": "5",
+    "pagina_enunciado": 134,
+    "pagina_respuesta": 134
+  },
+  {
+    "id": "roboetica-07-005",
+    "capitulo": 7,
+    "enunciado": "Según el capítulo 7, ¿por qué dos vías recogía opiniones SAM, el político virtual?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Consultando actas parlamentarias y realizando entrevistas presenciales concertadas."
+      },
+      {
+        "id": "2",
+        "texto": "Analizando programas de partidos y solicitando valoraciones a sus equipos de campaña."
+      },
+      {
+        "id": "3",
+        "texto": "Analizando opiniones en redes sociales y manteniendo diálogos directos en su chat."
+      },
+      {
+        "id": "4",
+        "texto": "Revisando noticias publicadas y comparando los resultados electorales por distrito."
+      },
+      {
+        "id": "5",
+        "texto": "Aplicando encuestas telefónicas y siguiendo las votaciones registradas en el Parlamento."
+      }
+    ],
+    "opcion_correcta_id": "3",
+    "pagina_enunciado": 135,
+    "pagina_respuesta": 135
+  },
+  {
+    "id": "roboetica-07-006",
+    "capitulo": 7,
+    "enunciado": "¿Qué impedimento se señala en el relato del manual sobre el intento de candidatura presidencial de Alisa?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Se exigía que hubiera ocupado antes un cargo municipal."
+      },
+      {
+        "id": "2",
+        "texto": "Solo podía comunicarse en idiomas distintos del ruso."
+      },
+      {
+        "id": "3",
+        "texto": "El sistema obligaba a que todos los candidatos formaran parte del mismo partido."
+      },
+      {
+        "id": "4",
+        "texto": "No cumplía el requisito de edad mínima descrito para la candidatura."
+      },
+      {
+        "id": "5",
+        "texto": "La candidatura se había presentado tras celebrarse la votación."
+      }
+    ],
+    "opcion_correcta_id": "4",
+    "pagina_enunciado": 135,
+    "pagina_respuesta": 135
+  },
+  {
+    "id": "roboetica-07-007",
+    "capitulo": 7,
+    "enunciado": "¿Qué muestra el ejemplo del AI Party japonés en la exposición del capítulo 7 sobre democracia algorítmica?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "La implantación de un programa nacional de consultas sin candidatos."
+      },
+      {
+        "id": "2",
+        "texto": "La propuesta de organizar un partido con varios políticos virtuales para concurrir a elecciones locales."
+      },
+      {
+        "id": "3",
+        "texto": "La sustitución de todas las cámaras legislativas por un solo sistema de decisión."
+      },
+      {
+        "id": "4",
+        "texto": "El uso de un gemelo personal como único medio autorizado para votar."
+      },
+      {
+        "id": "5",
+        "texto": "La creación de una comisión encargada de auditar las campañas electorales digitales."
+      }
+    ],
+    "opcion_correcta_id": "2",
+    "pagina_enunciado": 136,
+    "pagina_respuesta": 136
+  },
+  {
+    "id": "roboetica-07-008",
+    "capitulo": 7,
+    "enunciado": "¿Qué criterio ético atribuye el manual a los promotores de la moralidad algorítmica en la toma de decisiones democráticas?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "La aceptación razonada de las consecuencias por parte de todos los afectados."
+      },
+      {
+        "id": "2",
+        "texto": "La prioridad de las libertades básicas decidida tras un velo de ignorancia."
+      },
+      {
+        "id": "3",
+        "texto": "La elección prudente de un término medio entre dos excesos."
+      },
+      {
+        "id": "4",
+        "texto": "El mayor bien para la mayor cantidad de personas posible."
+      },
+      {
+        "id": "5",
+        "texto": "La aplicación de deberes con independencia de los resultados."
+      }
+    ],
+    "opcion_correcta_id": "4",
+    "pagina_enunciado": 137,
+    "pagina_respuesta": 137
+  },
+  {
+    "id": "roboetica-07-009",
+    "capitulo": 7,
+    "enunciado": "Según el capítulo 7, ¿qué criterio proponen los defensores de la neutralidad algorítmica para elegir representantes virtuales?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Su disposición a seguir las demandas del grupo más activo en la campaña."
+      },
+      {
+        "id": "2",
+        "texto": "Su adhesión previa a las medidas del gobierno en ejercicio."
+      },
+      {
+        "id": "3",
+        "texto": "Su capacidad técnica para recoger la voz ciudadana y decidir las prioridades políticas."
+      },
+      {
+        "id": "4",
+        "texto": "Su fidelidad a la ideología que prefiera cada elector."
+      },
+      {
+        "id": "5",
+        "texto": "Su antigüedad como representantes de una comunidad territorial."
+      }
+    ],
+    "opcion_correcta_id": "3",
+    "pagina_enunciado": 137,
+    "pagina_respuesta": 137
+  },
+  {
+    "id": "roboetica-07-010",
+    "capitulo": 7,
+    "enunciado": "¿A qué se refiere Hidalgo con la imagen del cuello de embudo en la democracia representativa?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "A que cada votante interviene directamente en demasiadas decisiones públicas."
+      },
+      {
+        "id": "2",
+        "texto": "A que el ejercicio del poder ciudadano se concentra en la elección periódica de representantes."
+      },
+      {
+        "id": "3",
+        "texto": "A que la administración central tarda en publicar los resultados de las elecciones locales."
+      },
+      {
+        "id": "4",
+        "texto": "A que el gran número de candidatos impide realizar recuentos nacionales."
+      },
+      {
+        "id": "5",
+        "texto": "A que los datos electorales circulan con más facilidad que los programas de gobierno."
+      }
+    ],
+    "opcion_correcta_id": "2",
+    "pagina_enunciado": 138,
+    "pagina_respuesta": 138
+  },
+  {
+    "id": "roboetica-07-011",
+    "capitulo": 7,
+    "enunciado": "¿Con qué finalidad introduce Hidalgo los gemelos digitales en su propuesta de democracia aumentada?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Transferir a los proveedores de tecnología la definición de las políticas."
+      },
+      {
+        "id": "2",
+        "texto": "Limitar la intervención ciudadana al sufragio periódico por partidos."
+      },
+      {
+        "id": "3",
+        "texto": "Sustituir a todos los legisladores por una única autoridad algorítmica central."
+      },
+      {
+        "id": "4",
+        "texto": "Unificar las preferencias de los electores en un programa ideológico común."
+      },
+      {
+        "id": "5",
+        "texto": "Ampliar la capacidad de la ciudadanía para participar directamente en política."
+      }
+    ],
+    "opcion_correcta_id": "5",
+    "pagina_enunciado": 139,
+    "pagina_respuesta": 139
+  },
+  {
+    "id": "roboetica-07-012",
+    "capitulo": 7,
+    "enunciado": "¿Por qué debería cambiar con el tiempo el gemelo digital de una persona en la propuesta de Hidalgo?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Porque aprende de sus datos y puede evolucionar a medida que cambian sus preferencias."
+      },
+      {
+        "id": "2",
+        "texto": "Porque adopta en cada legislatura las posiciones del partido ganador."
+      },
+      {
+        "id": "3",
+        "texto": "Porque recibe las mismas actualizaciones ideológicas que todos los demás gemelos."
+      },
+      {
+        "id": "4",
+        "texto": "Porque le corresponde anticipar y dirigir las preferencias que tendrá su usuario."
+      },
+      {
+        "id": "5",
+        "texto": "Porque debe reemplazar la información del usuario por el promedio electoral."
+      }
+    ],
+    "opcion_correcta_id": "1",
+    "pagina_enunciado": 141,
+    "pagina_respuesta": 141
+  },
+  {
+    "id": "roboetica-07-013",
+    "capitulo": 7,
+    "enunciado": "En la propuesta de democracia aumentada de Hidalgo, ¿para qué se simulan circunstancias sobrevenidas antes de que entre en vigor una política pública?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Para impedir que el público pueda cuestionar las decisiones tras su aprobación."
+      },
+      {
+        "id": "2",
+        "texto": "Para poner a prueba su resistencia y anticipar oportunidades, debilidades o amenazas."
+      },
+      {
+        "id": "3",
+        "texto": "Para decidir qué partido controlará el acceso a los gemelos digitales."
+      },
+      {
+        "id": "4",
+        "texto": "Para sustituir cualquier evaluación posterior por un único sondeo de opinión."
+      },
+      {
+        "id": "5",
+        "texto": "Para determinar de antemano qué ciudadano deberá votar en nombre de todos."
+      }
+    ],
+    "opcion_correcta_id": "2",
+    "pagina_enunciado": 141,
+    "pagina_respuesta": 141
+  },
+  {
+    "id": "roboetica-07-014",
+    "capitulo": 7,
+    "enunciado": "¿De qué se nutre el gemelo digital que replica todo o parte de un sistema democrático?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "De los perfiles de los candidatos que ya han ocupado un cargo de gobierno."
+      },
+      {
+        "id": "2",
+        "texto": "De las representaciones digitales de las personas, organizaciones e instituciones del sistema."
+      },
+      {
+        "id": "3",
+        "texto": "Solo de los resultados agregados de la última elección nacional."
+      },
+      {
+        "id": "4",
+        "texto": "De un modelo único de ciudadano que los programadores fijan antes de la simulación."
+      },
+      {
+        "id": "5",
+        "texto": "De los perfiles de sistemas democráticos extranjeros sin modelos locales."
+      }
+    ],
+    "opcion_correcta_id": "2",
+    "pagina_enunciado": 142,
+    "pagina_respuesta": 142
+  },
+  {
+    "id": "roboetica-07-015",
+    "capitulo": 7,
+    "enunciado": "¿Qué principio de diseño ejemplifica una plataforma como Polis cuando recoge y sintetiza comentarios de muchos participantes para facilitar la deliberación distribuida?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "La accesibilidad."
+      },
+      {
+        "id": "2",
+        "texto": "La mejora continua."
+      },
+      {
+        "id": "3",
+        "texto": "La hiperconectividad."
+      },
+      {
+        "id": "4",
+        "texto": "La predictibilidad."
+      },
+      {
+        "id": "5",
+        "texto": "La escalabilidad."
+      }
+    ],
+    "opcion_correcta_id": "5",
+    "pagina_enunciado": 143,
+    "pagina_respuesta": 143
+  },
+  {
+    "id": "roboetica-07-016",
+    "capitulo": 7,
+    "enunciado": "¿Qué práctica encarna el principio de mejora continua de la democracia aumentada?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Compartir entre países indicadores generales sobre el sistema democrático."
+      },
+      {
+        "id": "2",
+        "texto": "Aumentar el número de usuarios admitidos en cada sesión de deliberación."
+      },
+      {
+        "id": "3",
+        "texto": "Mantener conectadas permanentemente las representaciones físicas y virtuales."
+      },
+      {
+        "id": "4",
+        "texto": "Prever los impactos de una ley en distintos plazos antes de redactarla."
+      },
+      {
+        "id": "5",
+        "texto": "Permitir que los usuarios revisen y corrijan las sugerencias o decisiones de sus gemelos digitales."
+      }
+    ],
+    "opcion_correcta_id": "5",
+    "pagina_enunciado": 143,
+    "pagina_respuesta": 143
+  },
+  {
+    "id": "roboetica-07-017",
+    "capitulo": 7,
+    "enunciado": "¿Cómo puede afectar la brecha digital rural y urbana a una democracia basada en recopilar datos de personas hiperconectadas?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Puede otorgar más influencia a quienes generan un flujo constante de datos y dejar peor representados a otros grupos."
+      },
+      {
+        "id": "2",
+        "texto": "Puede hacer que los entornos con menos conectividad se vuelvan automáticamente más influyentes."
+      },
+      {
+        "id": "3",
+        "texto": "Puede limitar únicamente la velocidad de publicación de los resultados electorales."
+      },
+      {
+        "id": "4",
+        "texto": "Puede equilibrar la influencia política porque todas las opiniones quedan registradas con la misma frecuencia."
+      },
+      {
+        "id": "5",
+        "texto": "Puede influir en el coste de administrar el sistema sin alterar a quién representa."
+      }
+    ],
+    "opcion_correcta_id": "1",
+    "pagina_enunciado": 146,
+    "pagina_respuesta": 146
+  },
+  {
+    "id": "roboetica-07-018",
+    "capitulo": 7,
+    "enunciado": "¿Qué consecuencia del programa IMPACT usa el manual para ilustrar la opacidad algorítmica?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "La imposibilidad de recibir solicitudes de empleo de candidatas a puestos técnicos."
+      },
+      {
+        "id": "2",
+        "texto": "El despido de docentes valorados sin que quedara claro el motivo de la decisión."
+      },
+      {
+        "id": "3",
+        "texto": "La publicación de datos médicos del profesorado al evaluar su desempeño."
+      },
+      {
+        "id": "4",
+        "texto": "La renuncia del alumnado a un sistema de voto escolar telemático."
+      },
+      {
+        "id": "5",
+        "texto": "La retirada de un chatbot tras difundir mensajes discriminatorios."
+      }
+    ],
+    "opcion_correcta_id": "2",
+    "pagina_enunciado": 147,
+    "pagina_respuesta": 147
+  },
+  {
+    "id": "roboetica-07-019",
+    "capitulo": 7,
+    "enunciado": "¿Qué sesgo detectó Amazon en el algoritmo de selección de personal que cita el manual?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Discriminaba a mujeres que postulaban a puestos técnicos."
+      },
+      {
+        "id": "2",
+        "texto": "Priorizaba a los aspirantes con menos experiencia en cualquier puesto."
+      },
+      {
+        "id": "3",
+        "texto": "Rechazaba a los aspirantes con formación tecnológica previa."
+      },
+      {
+        "id": "4",
+        "texto": "Ponderaba en exceso las referencias de candidatas a puestos técnicos."
+      },
+      {
+        "id": "5",
+        "texto": "Descartaba de forma preferente a candidatos residentes en áreas rurales."
+      }
+    ],
+    "opcion_correcta_id": "1",
+    "pagina_enunciado": 149,
+    "pagina_respuesta": 149
+  },
+  {
+    "id": "roboetica-07-020",
+    "capitulo": 7,
+    "enunciado": "En el relato «Franchise» comentado por el manual, ¿por qué selecciona Multivac a un único ciudadano?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Porque sus preferencias se apartan más que ninguna otra de las de la mayoría."
+      },
+      {
+        "id": "2",
+        "texto": "Porque todas las candidaturas lo nombraron árbitro de la elección."
+      },
+      {
+        "id": "3",
+        "texto": "Porque ha probado tener más conocimientos políticos que los demás."
+      },
+      {
+        "id": "4",
+        "texto": "Porque lo considera el más representativo del electorado en ese momento."
+      },
+      {
+        "id": "5",
+        "texto": "Porque fue seleccionado en un sorteo que daba a todos la misma probabilidad."
+      }
+    ],
+    "opcion_correcta_id": "4",
+    "pagina_enunciado": 151,
+    "pagina_respuesta": 152
+  }
+]

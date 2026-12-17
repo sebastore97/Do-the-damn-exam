@@ -1,0 +1,602 @@
+[
+  {
+    "id": "roboetica-02-001",
+    "capitulo": 2,
+    "enunciado": "¿Qué aspecto de la Primera Revolución Industrial toma el capítulo 2 como punto de partida histórico?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "La automatización de la deliberación política."
+      },
+      {
+        "id": "2",
+        "texto": "La digitalización de la contratación."
+      },
+      {
+        "id": "3",
+        "texto": "La mecanización del trabajo."
+      },
+      {
+        "id": "4",
+        "texto": "La automatización de tareas cognitivas."
+      },
+      {
+        "id": "5",
+        "texto": "La delegación del cuidado a máquinas inteligentes."
+      }
+    ],
+    "opcion_correcta_id": "3",
+    "pagina_enunciado": 25,
+    "pagina_respuesta": 25
+  },
+  {
+    "id": "roboetica-02-002",
+    "capitulo": 2,
+    "enunciado": "En el mito griego que comenta el manual, ¿qué tarea tenía asignada Talos?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Entregar a la humanidad el fuego que guardaba Zeus."
+      },
+      {
+        "id": "2",
+        "texto": "Proteger los dominios de Minos en Creta."
+      },
+      {
+        "id": "3",
+        "texto": "Guiar barcos hacia los destinos que indicara la tripulación."
+      },
+      {
+        "id": "4",
+        "texto": "Impartir justicia como escudero de un caballero."
+      },
+      {
+        "id": "5",
+        "texto": "Atender a Hefesto en su taller y anticipar sus necesidades."
+      }
+    ],
+    "opcion_correcta_id": "2",
+    "pagina_enunciado": 26,
+    "pagina_respuesta": 26
+  },
+  {
+    "id": "roboetica-02-003",
+    "capitulo": 2,
+    "enunciado": "¿Qué propiedad destaca el manual en el barco que aparece en la Odisea?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Registraba los viajes y proponía destinos nuevos."
+      },
+      {
+        "id": "2",
+        "texto": "Su timón podía llevar a los tripulantes al destino indicado."
+      },
+      {
+        "id": "3",
+        "texto": "Podía construir por sí mismo embarcaciones auxiliares."
+      },
+      {
+        "id": "4",
+        "texto": "Su tripulación podía desplegar autómatas para reparar el casco."
+      },
+      {
+        "id": "5",
+        "texto": "Podía reconocer a los gobernantes de los puertos que visitaba."
+      }
+    ],
+    "opcion_correcta_id": "2",
+    "pagina_enunciado": 26,
+    "pagina_respuesta": 26
+  },
+  {
+    "id": "roboetica-02-004",
+    "capitulo": 2,
+    "enunciado": "¿Qué rasgo de las ayudantes doradas de Hefesto hace que el manual las presente como un antecedente imaginario de la IA?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Podían anticipar necesidades y responder de manera autónoma."
+      },
+      {
+        "id": "2",
+        "texto": "Seleccionaban sus movimientos al azar cuando se detenía la forja."
+      },
+      {
+        "id": "3",
+        "texto": "Transformaban órdenes escritas en movimientos preestablecidos."
+      },
+      {
+        "id": "4",
+        "texto": "Ejecutaban una secuencia fija marcada por un reloj."
+      },
+      {
+        "id": "5",
+        "texto": "Dependían de las instrucciones de cada dios para iniciar cualquier tarea."
+      }
+    ],
+    "opcion_correcta_id": "1",
+    "pagina_enunciado": 27,
+    "pagina_respuesta": 27
+  },
+  {
+    "id": "roboetica-02-005",
+    "capitulo": 2,
+    "enunciado": "¿Qué problema moral plantea la manera en que el escudero Talus imparte justicia?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Ajusta el castigo a la reacción que observa en el público."
+      },
+      {
+        "id": "2",
+        "texto": "Hace depender su veredicto de la riqueza de las partes."
+      },
+      {
+        "id": "3",
+        "texto": "Renuncia a juzgar cuando no puede hallar un caso anterior equivalente."
+      },
+      {
+        "id": "4",
+        "texto": "Aplica la justicia de forma implacable sin considerar las circunstancias atenuantes."
+      },
+      {
+        "id": "5",
+        "texto": "Cede sistemáticamente la decisión a otros escuderos."
+      }
+    ],
+    "opcion_correcta_id": "4",
+    "pagina_enunciado": 27,
+    "pagina_respuesta": 27
+  },
+  {
+    "id": "roboetica-02-006",
+    "capitulo": 2,
+    "enunciado": "¿Qué significado da el manual al término eslavo «robota» al explicar el origen de la palabra «robot»?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Máquina autónoma."
+      },
+      {
+        "id": "2",
+        "texto": "Oficio mecánico."
+      },
+      {
+        "id": "3",
+        "texto": "Trabajo forzado."
+      },
+      {
+        "id": "4",
+        "texto": "Juicio automatizado."
+      },
+      {
+        "id": "5",
+        "texto": "Trabajo asalariado."
+      }
+    ],
+    "opcion_correcta_id": "3",
+    "pagina_enunciado": 28,
+    "pagina_respuesta": 28
+  },
+  {
+    "id": "roboetica-02-007",
+    "capitulo": 2,
+    "enunciado": "En «Los robots universales de Rossum», la obra de Karel Čapek que presenta el capítulo 2, ¿qué ocurre tras dotar de alma a los robots?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Quedan incapacitados para distinguir las órdenes recibidas."
+      },
+      {
+        "id": "2",
+        "texto": "Solicitan que se les reconozca como trabajadores asalariados."
+      },
+      {
+        "id": "3",
+        "texto": "Abandonan la fábrica para fundar un taller propio."
+      },
+      {
+        "id": "4",
+        "texto": "Rechazan el aprendizaje y vuelven a su programación inicial."
+      },
+      {
+        "id": "5",
+        "texto": "Se rebelan contra sus creadores y la humanidad."
+      }
+    ],
+    "opcion_correcta_id": "5",
+    "pagina_enunciado": 28,
+    "pagina_respuesta": 28
+  },
+  {
+    "id": "roboetica-02-008",
+    "capitulo": 2,
+    "enunciado": "¿A quién se refiere la regla cero que Asimov añadió a las tres reglas originales de la robótica?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "A cada propietario del robot."
+      },
+      {
+        "id": "2",
+        "texto": "Al robot como agente autónomo."
+      },
+      {
+        "id": "3",
+        "texto": "A las personas que programan el robot."
+      },
+      {
+        "id": "4",
+        "texto": "A los usuarios que emiten la orden."
+      },
+      {
+        "id": "5",
+        "texto": "A la humanidad en su conjunto."
+      }
+    ],
+    "opcion_correcta_id": "5",
+    "pagina_enunciado": 28,
+    "pagina_respuesta": 28
+  },
+  {
+    "id": "roboetica-02-009",
+    "capitulo": 2,
+    "enunciado": "Según el capítulo 2, ¿qué función cumplía Unimate en la cadena de montaje de automóviles?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Distribuía los turnos de trabajo según la carga de cada operario."
+      },
+      {
+        "id": "2",
+        "texto": "Medía la demanda comercial y ajustaba el ritmo de producción."
+      },
+      {
+        "id": "3",
+        "texto": "Desplazaba piezas y soldaba los elementos que manipulaba."
+      },
+      {
+        "id": "4",
+        "texto": "Diseñaba los componentes y los enviaba a las líneas de fabricación."
+      },
+      {
+        "id": "5",
+        "texto": "Inspeccionaba los vehículos acabados mediante visión artificial."
+      }
+    ],
+    "opcion_correcta_id": "3",
+    "pagina_enunciado": 28,
+    "pagina_respuesta": 28
+  },
+  {
+    "id": "roboetica-02-010",
+    "capitulo": 2,
+    "enunciado": "Según el capítulo 2, ¿qué sistemas compara la cibernética de Norbert Wiener?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "La precisión de los algoritmos simbólicos y los conexionistas."
+      },
+      {
+        "id": "2",
+        "texto": "Las reglas del razonamiento moral y las normas jurídicas."
+      },
+      {
+        "id": "3",
+        "texto": "Las tasas de productividad de distintas generaciones de robots."
+      },
+      {
+        "id": "4",
+        "texto": "Las capacidades de cómputo de máquinas programables y no programables."
+      },
+      {
+        "id": "5",
+        "texto": "Los sistemas de control y comunicación de seres vivos y máquinas."
+      }
+    ],
+    "opcion_correcta_id": "5",
+    "pagina_enunciado": 29,
+    "pagina_respuesta": 29
+  },
+  {
+    "id": "roboetica-02-011",
+    "capitulo": 2,
+    "enunciado": "En el análisis de la Primera Revolución Industrial de Hobsbawm que recoge el capítulo 2, ¿qué efecto tuvo la mecanización además de cambiar las relaciones de producción?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Evitó la aparición de nuevas divisiones sociales."
+      },
+      {
+        "id": "2",
+        "texto": "Redujo las diferencias entre la industria y la agricultura."
+      },
+      {
+        "id": "3",
+        "texto": "Limitó los conflictos laborales a los sectores de transporte."
+      },
+      {
+        "id": "4",
+        "texto": "Transformó las formas de socialización."
+      },
+      {
+        "id": "5",
+        "texto": "Estabilizó la distribución del trabajo en oficios tradicionales."
+      }
+    ],
+    "opcion_correcta_id": "4",
+    "pagina_enunciado": 30,
+    "pagina_respuesta": 30
+  },
+  {
+    "id": "roboetica-02-012",
+    "capitulo": 2,
+    "enunciado": "Según Keane, ¿qué tipo de actividad distingue la segunda revolución de las máquinas de la mecanización anterior?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "La división del trabajo manual en operaciones repetibles."
+      },
+      {
+        "id": "2",
+        "texto": "La sustitución del esfuerzo muscular por energía mecánica."
+      },
+      {
+        "id": "3",
+        "texto": "La introducción del transporte ferroviario para mover grandes cargas."
+      },
+      {
+        "id": "4",
+        "texto": "La instalación de máquinas textiles para aumentar la producción."
+      },
+      {
+        "id": "5",
+        "texto": "La automatización de tareas cognitivas antes atribuidas en exclusiva a las personas."
+      }
+    ],
+    "opcion_correcta_id": "5",
+    "pagina_enunciado": 31,
+    "pagina_respuesta": 31
+  },
+  {
+    "id": "roboetica-02-013",
+    "capitulo": 2,
+    "enunciado": "¿Qué logro atribuye el capítulo 2 a la cuarta generación de unidades de procesamiento tensorial de Google?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "El diagnóstico de enfermedades con datos hospitalarios sin digitalizar."
+      },
+      {
+        "id": "2",
+        "texto": "El rediseño y la reproducción de sus propios chips de IA."
+      },
+      {
+        "id": "3",
+        "texto": "La generación de un lenguaje de programación para la maquinaria textil."
+      },
+      {
+        "id": "4",
+        "texto": "El control de robots de montaje mediante una red electromecánica."
+      },
+      {
+        "id": "5",
+        "texto": "La creación de gemelos digitales que representan a electores."
+      }
+    ],
+    "opcion_correcta_id": "2",
+    "pagina_enunciado": 31,
+    "pagina_respuesta": 31
+  },
+  {
+    "id": "roboetica-02-014",
+    "capitulo": 2,
+    "enunciado": "¿Qué dos movimientos cita el capítulo 2 al hablar de las reacciones a la mecanización en las fábricas?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "El taylorismo y el fordismo."
+      },
+      {
+        "id": "2",
+        "texto": "El cooperativismo y el mutualismo."
+      },
+      {
+        "id": "3",
+        "texto": "El sufragismo y el abolicionismo."
+      },
+      {
+        "id": "4",
+        "texto": "El cartismo y el ludismo."
+      },
+      {
+        "id": "5",
+        "texto": "El utilitarismo y el positivismo."
+      }
+    ],
+    "opcion_correcta_id": "4",
+    "pagina_enunciado": 32,
+    "pagina_respuesta": 32
+  },
+  {
+    "id": "roboetica-02-015",
+    "capitulo": 2,
+    "enunciado": "¿Cómo explica el capítulo 2 que la mecanización deteriorara las condiciones laborales del proletariado industrial?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Las mejoras de productividad se repartieron entre un número creciente de puestos."
+      },
+      {
+        "id": "2",
+        "texto": "La reducción de las jornadas obligó a las fábricas a ampliar sus plantillas."
+      },
+      {
+        "id": "3",
+        "texto": "Aumentó la demanda de trabajadores mientras escaseaba la mano de obra."
+      },
+      {
+        "id": "4",
+        "texto": "La contratación se desplazó hacia empleos con mayor poder de negociación."
+      },
+      {
+        "id": "5",
+        "texto": "Aumentó la oferta de mano de obra mientras disminuía la demanda de trabajadores."
+      }
+    ],
+    "opcion_correcta_id": "5",
+    "pagina_enunciado": 32,
+    "pagina_respuesta": 32
+  },
+  {
+    "id": "roboetica-02-016",
+    "capitulo": 2,
+    "enunciado": "¿Por qué sostiene el capítulo 2 que los efectos de la nueva revolución de las máquinas rebasan el ámbito laboral?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Porque también afectan a la manera de entender y aplicar valores como la autonomía y la dignidad."
+      },
+      {
+        "id": "2",
+        "texto": "Porque trasladan la relación laboral de la fábrica a servicios remotos."
+      },
+      {
+        "id": "3",
+        "texto": "Porque se concentran en los costes de inversión y en la productividad."
+      },
+      {
+        "id": "4",
+        "texto": "Porque cambian ante todo la formación que se exige a los trabajadores."
+      },
+      {
+        "id": "5",
+        "texto": "Porque se traducen principalmente en cambios de horario y salario."
+      }
+    ],
+    "opcion_correcta_id": "1",
+    "pagina_enunciado": 33,
+    "pagina_respuesta": 33
+  },
+  {
+    "id": "roboetica-02-017",
+    "capitulo": 2,
+    "enunciado": "¿Qué réplica ofrece el manual a la idea de que la robótica inteligente solo puede sustituir puestos en la base de la producción?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Los informes citados prevén que el empleo industrial crecerá en todos los niveles."
+      },
+      {
+        "id": "2",
+        "texto": "La demanda de perfiles STEM impide que se automaticen los trabajos cualificados."
+      },
+      {
+        "id": "3",
+        "texto": "Ya se emplea en tareas de decisión política y empresarial, entre otras funciones cualificadas."
+      },
+      {
+        "id": "4",
+        "texto": "Las máquinas solo asumen funciones directivas tras reemplazar toda la plantilla."
+      },
+      {
+        "id": "5",
+        "texto": "Las aplicaciones de IA en salud se limitan al mantenimiento de equipos."
+      }
+    ],
+    "opcion_correcta_id": "3",
+    "pagina_enunciado": 34,
+    "pagina_respuesta": 34
+  },
+  {
+    "id": "roboetica-02-018",
+    "capitulo": 2,
+    "enunciado": "¿A quién propone priorizar el capítulo 2 al formular políticas frente a la obsolescencia laboral ligada a la robótica?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "A los sectores con mayor capacidad para invertir en IA."
+      },
+      {
+        "id": "2",
+        "texto": "A los equipos que desarrollan aplicaciones de alto impacto comercial."
+      },
+      {
+        "id": "3",
+        "texto": "A las instituciones que pueden trasladar su actividad al exterior."
+      },
+      {
+        "id": "4",
+        "texto": "A los grupos más desfavorecidos, que notarían antes los efectos."
+      },
+      {
+        "id": "5",
+        "texto": "A los consumidores con mayor demanda de nuevos servicios."
+      }
+    ],
+    "opcion_correcta_id": "4",
+    "pagina_enunciado": 35,
+    "pagina_respuesta": 35
+  },
+  {
+    "id": "roboetica-02-019",
+    "capitulo": 2,
+    "enunciado": "¿Qué riesgo de responsabilidad señala el manual cuando se trata a una máquina implicada en un accidente como agente moral artificial?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Que los usuarios asuman que deben reparar el software por su cuenta."
+      },
+      {
+        "id": "2",
+        "texto": "Que se descargue en la máquina una responsabilidad que corresponde examinar también en las personas y organizaciones."
+      },
+      {
+        "id": "3",
+        "texto": "Que los fabricantes pasen a responder automáticamente por cualquier uso ajeno a sus instrucciones."
+      },
+      {
+        "id": "4",
+        "texto": "Que la responsabilidad jurídica quede determinada por la frecuencia estadística de los accidentes."
+      },
+      {
+        "id": "5",
+        "texto": "Que se atribuya todo accidente a un error humano aunque haya fallos de diseño."
+      }
+    ],
+    "opcion_correcta_id": "2",
+    "pagina_enunciado": 35,
+    "pagina_respuesta": 36
+  },
+  {
+    "id": "roboetica-02-020",
+    "capitulo": 2,
+    "enunciado": "¿Qué reacción humana ante un robot de aspecto casi humano ilustra el valle inquietante de Masahiro Mori, según el capítulo 2?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Un robot casi humano puede suscitar rechazo pese a la familiaridad de su apariencia."
+      },
+      {
+        "id": "2",
+        "texto": "La familiaridad depende del tiempo de uso y no del parecido con una persona."
+      },
+      {
+        "id": "3",
+        "texto": "Un robot poco antropomórfico produce siempre más rechazo que uno hiperrealista."
+      },
+      {
+        "id": "4",
+        "texto": "La simpatía por un robot aumenta de manera uniforme con su parecido humano."
+      },
+      {
+        "id": "5",
+        "texto": "La reacción depende de la utilidad de la tarea con independencia de la apariencia."
+      }
+    ],
+    "opcion_correcta_id": "1",
+    "pagina_enunciado": 37,
+    "pagina_respuesta": 37
+  }
+]

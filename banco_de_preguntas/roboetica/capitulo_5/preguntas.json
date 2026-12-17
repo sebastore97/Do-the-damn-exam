@@ -1,0 +1,602 @@
+[
+  {
+    "id": "roboetica-05-001",
+    "capitulo": 5,
+    "enunciado": "Además de contribuir al diseño de redes artificiales, ¿qué aportan los estudios neurocientíficos al desarrollo de la IA según el capítulo 5?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Un procedimiento para asegurar que la máquina comparte las razones de los participantes."
+      },
+      {
+        "id": "2",
+        "texto": "Un método para deducir valores universales a partir de la estructura de una red."
+      },
+      {
+        "id": "3",
+        "texto": "Datos sobre emociones, sentimientos y otros factores que intervienen en el aprendizaje y las decisiones."
+      },
+      {
+        "id": "4",
+        "texto": "Criterios consensuados para determinar qué conducta es justa en cada contexto."
+      },
+      {
+        "id": "5",
+        "texto": "Un conjunto completo de reglas para reemplazar la toma de decisiones humana."
+      }
+    ],
+    "opcion_correcta_id": "3",
+    "pagina_enunciado": 90,
+    "pagina_respuesta": 90
+  },
+  {
+    "id": "roboetica-05-002",
+    "capitulo": 5,
+    "enunciado": "El capítulo 5 distingue entre moral como competencia, como capacidad y como aprendizaje en la inteligencia moral artificial. ¿Qué problema corresponde a la moral como capacidad?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Captar señales cerebrales durante una tarea y convertirlas en datos."
+      },
+      {
+        "id": "2",
+        "texto": "Construir una estructura que pueda emitir juicios sobre conflictos de valor."
+      },
+      {
+        "id": "3",
+        "texto": "Determinar cómo, cuándo y por qué la máquina debería usar una estructura moral en un conflicto."
+      },
+      {
+        "id": "4",
+        "texto": "Aprender y desarrollar un saber crítico de carácter postconvencional."
+      },
+      {
+        "id": "5",
+        "texto": "Calcular cuántos ejemplos necesita un sistema para clasificar conductas."
+      }
+    ],
+    "opcion_correcta_id": "3",
+    "pagina_enunciado": 91,
+    "pagina_respuesta": 91
+  },
+  {
+    "id": "roboetica-05-003",
+    "capitulo": 5,
+    "enunciado": "En las redes neuronales artificiales que describe el capítulo 5, ¿en qué se especializan las unidades de proceso?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "En decidir por separado la respuesta final del sistema."
+      },
+      {
+        "id": "2",
+        "texto": "En conservar las instrucciones de su programador como juicios invariables."
+      },
+      {
+        "id": "3",
+        "texto": "En proyectar una explicación completa de la decisión para el usuario."
+      },
+      {
+        "id": "4",
+        "texto": "En analizar alguna característica concreta del objeto observado."
+      },
+      {
+        "id": "5",
+        "texto": "En almacenar de forma íntegra cada objeto observado."
+      }
+    ],
+    "opcion_correcta_id": "4",
+    "pagina_enunciado": 93,
+    "pagina_respuesta": 93
+  },
+  {
+    "id": "roboetica-05-004",
+    "capitulo": 5,
+    "enunciado": "¿Qué dos operaciones definen el aprendizaje de valores por selección evolutiva en el manual?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Premiar cada conducta prevista y declarar por adelantado qué valor la motiva."
+      },
+      {
+        "id": "2",
+        "texto": "Mantener fijo el objetivo y modificar la valoración que la máquina hace de él."
+      },
+      {
+        "id": "3",
+        "texto": "Proporcionar objetivos provisionales y un fin simple que admita desarrollo."
+      },
+      {
+        "id": "4",
+        "texto": "Ampliar el catálogo de valores y seleccionar los que funcionan mejor en el entorno."
+      },
+      {
+        "id": "5",
+        "texto": "Vincular valores complejos con objetivos y fijarlos sin evaluación posterior."
+      }
+    ],
+    "opcion_correcta_id": "4",
+    "pagina_enunciado": 94,
+    "pagina_respuesta": 94
+  },
+  {
+    "id": "roboetica-05-005",
+    "capitulo": 5,
+    "enunciado": "¿Por qué critica el manual el criterio con el que la selección evolutiva elige valores?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Impide incorporar cualquier valor observado en la práctica."
+      },
+      {
+        "id": "2",
+        "texto": "Exige que todos los valores permanezcan en el catálogo, aunque funcionen mal."
+      },
+      {
+        "id": "3",
+        "texto": "Concede a cada persona el mismo poder para cambiar la función de evaluación."
+      },
+      {
+        "id": "4",
+        "texto": "Prescinde del rendimiento y depende únicamente del voto de los afectados."
+      },
+      {
+        "id": "5",
+        "texto": "Prioriza la adaptación al medio y puede perpetuar injusticias presentes en él."
+      }
+    ],
+    "opcion_correcta_id": "5",
+    "pagina_enunciado": 95,
+    "pagina_respuesta": 95
+  },
+  {
+    "id": "roboetica-05-006",
+    "capitulo": 5,
+    "enunciado": "Según el capítulo 5, ¿qué experiencia orienta el aprendizaje de valores por refuerzo?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Recibir un estímulo, una recompensa o información tras una decisión y ajustar actuaciones posteriores."
+      },
+      {
+        "id": "2",
+        "texto": "Elegir fines últimos nuevos cada vez que se alcanza un objetivo provisional."
+      },
+      {
+        "id": "3",
+        "texto": "Dialogar con los afectados hasta justificar públicamente cada valor."
+      },
+      {
+        "id": "4",
+        "texto": "Vincular cada concepto de forma directa con todos los valores posibles."
+      },
+      {
+        "id": "5",
+        "texto": "Eliminar valores antes de que el sistema pueda probarlos en el entorno."
+      }
+    ],
+    "opcion_correcta_id": "1",
+    "pagina_enunciado": 95,
+    "pagina_respuesta": 95
+  },
+  {
+    "id": "roboetica-05-007",
+    "capitulo": 5,
+    "enunciado": "¿Qué problema ilustra el argumento de Samuel Bowles de que los buenos incentivos no hacen buenos ciudadanos?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Que una recompensa pierde todo efecto cuando se concede en más de un contexto."
+      },
+      {
+        "id": "2",
+        "texto": "Que la conducta puede depender de la expectativa de premio, aunque actuar por deber pueda implicar un coste."
+      },
+      {
+        "id": "3",
+        "texto": "Que la conducta más premiada coincide necesariamente con la más justa."
+      },
+      {
+        "id": "4",
+        "texto": "Que la ausencia de premios permite medir directamente la autonomía moral."
+      },
+      {
+        "id": "5",
+        "texto": "Que los incentivos solo cambian la conducta si se revelan todos los valores de la función."
+      }
+    ],
+    "opcion_correcta_id": "2",
+    "pagina_enunciado": 95,
+    "pagina_respuesta": 96
+  },
+  {
+    "id": "roboetica-05-008",
+    "capitulo": 5,
+    "enunciado": "¿En qué consiste el aprendizaje por asociación en el contexto de la adquisición artificial de valores?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "En ampliar el catálogo de valores y eliminar los de peor desempeño."
+      },
+      {
+        "id": "2",
+        "texto": "En introducir una norma fija para cada situación antes del aprendizaje."
+      },
+      {
+        "id": "3",
+        "texto": "En dotar al sistema de metas instrumentales provisionales y un fin inicialmente simple."
+      },
+      {
+        "id": "4",
+        "texto": "En premiar las decisiones sin indicar qué valores las han hecho merecedoras del premio."
+      },
+      {
+        "id": "5",
+        "texto": "En vincular valores con conceptos u objetivos, como relacionar el gobierno con la honestidad."
+      }
+    ],
+    "opcion_correcta_id": "5",
+    "pagina_enunciado": 96,
+    "pagina_respuesta": 96
+  },
+  {
+    "id": "roboetica-05-009",
+    "capitulo": 5,
+    "enunciado": "¿Qué metas suministra al comienzo el aprendizaje por andamiaje descrito en el capítulo 5?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Una puntuación por cada decisión, sin indicarle al sistema ninguna meta final."
+      },
+      {
+        "id": "2",
+        "texto": "Un catálogo cerrado de fines últimos que el sistema debe ejecutar en un orden fijo."
+      },
+      {
+        "id": "3",
+        "texto": "Fines sucesivos escogidos únicamente por votación de los usuarios."
+      },
+      {
+        "id": "4",
+        "texto": "Metas finales complejas sin objetivos intermedios que permitan practicar."
+      },
+      {
+        "id": "5",
+        "texto": "Objetivos instrumentales provisionales y objetivos finales simples que el sistema puede desarrollar."
+      }
+    ],
+    "opcion_correcta_id": "5",
+    "pagina_enunciado": 96,
+    "pagina_respuesta": 96
+  },
+  {
+    "id": "roboetica-05-010",
+    "capitulo": 5,
+    "enunciado": "Al comparar la valoración con el andamiaje, ¿qué cambia en el aprendizaje por valoración?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "La cantidad de objetivos provisionales, que se reduce en cada ciclo."
+      },
+      {
+        "id": "2",
+        "texto": "El objetivo mismo, que se sustituye según la experiencia acumulada."
+      },
+      {
+        "id": "3",
+        "texto": "El conjunto de datos empíricos, que deja de intervenir en la evaluación."
+      },
+      {
+        "id": "4",
+        "texto": "La valoración que hace la máquina del objetivo, que permanece fijo."
+      },
+      {
+        "id": "5",
+        "texto": "La identidad de los programadores encargados de seleccionar los objetivos."
+      }
+    ],
+    "opcion_correcta_id": "4",
+    "pagina_enunciado": 97,
+    "pagina_respuesta": 97
+  },
+  {
+    "id": "roboetica-05-011",
+    "capitulo": 5,
+    "enunciado": "¿Qué dificultad señala Bostrom respecto de un sistema que llega a conocer e interpretar los valores que se le quieren enseñar?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Que comprender el marco axiológico obliga al sistema a abandonar toda meta."
+      },
+      {
+        "id": "2",
+        "texto": "Que aprender los valores impide corregir estimaciones empíricas anteriores."
+      },
+      {
+        "id": "3",
+        "texto": "Que entender los valores no garantiza que el sistema se sienta motivado a seguirlos como se pretende."
+      },
+      {
+        "id": "4",
+        "texto": "Que la comprensión de valores solo es posible si se eliminan los datos observacionales."
+      },
+      {
+        "id": "5",
+        "texto": "Que un sistema motivado por valores no puede estimar el efecto de sus acciones."
+      }
+    ],
+    "opcion_correcta_id": "3",
+    "pagina_enunciado": 97,
+    "pagina_respuesta": 97
+  },
+  {
+    "id": "roboetica-05-012",
+    "capitulo": 5,
+    "enunciado": "¿De qué se ocupa la neuroeducación moral según la definición del capítulo 5?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Del aprendizaje moral y su aplicación a la enseñanza en distintos ámbitos de actividad."
+      },
+      {
+        "id": "2",
+        "texto": "De reproducir en un robot todas las funciones cognitivas del cerebro."
+      },
+      {
+        "id": "3",
+        "texto": "De certificar la calidad de los datos utilizados para entrenar redes artificiales."
+      },
+      {
+        "id": "4",
+        "texto": "De clasificar los trastornos de la conducta para asignar un tratamiento clínico."
+      },
+      {
+        "id": "5",
+        "texto": "De convertir las preferencias de una comunidad en un código jurídico."
+      }
+    ],
+    "opcion_correcta_id": "1",
+    "pagina_enunciado": 98,
+    "pagina_respuesta": 98
+  },
+  {
+    "id": "roboetica-05-013",
+    "capitulo": 5,
+    "enunciado": "¿Con qué modalidad de aprendizaje relaciona el capítulo 5 las neuronas espejo?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Con la deducción de principios a partir de axiomas."
+      },
+      {
+        "id": "2",
+        "texto": "Con el cálculo consciente de la recompensa de cada conducta."
+      },
+      {
+        "id": "3",
+        "texto": "Con la selección de conductas solo por sus resultados acumulados."
+      },
+      {
+        "id": "4",
+        "texto": "Con la memorización mecánica de listas de normas."
+      },
+      {
+        "id": "5",
+        "texto": "Con el aprendizaje vicario mediante imitación y empatía."
+      }
+    ],
+    "opcion_correcta_id": "5",
+    "pagina_enunciado": 98,
+    "pagina_respuesta": 99
+  },
+  {
+    "id": "roboetica-05-014",
+    "capitulo": 5,
+    "enunciado": "Según el capítulo 5, ¿cómo favorece la automatización de procesos mentales la reflexión crítica de las personas?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Impide recuperar conductas anteriores que puedan sesgar una decisión."
+      },
+      {
+        "id": "2",
+        "texto": "Hace innecesario incorporar información nueva a lo ya conocido."
+      },
+      {
+        "id": "3",
+        "texto": "Reduce el consumo de memoria de trabajo y deja capacidad disponible."
+      },
+      {
+        "id": "4",
+        "texto": "Aumenta la memoria de trabajo al hacer más costosa cada operación."
+      },
+      {
+        "id": "5",
+        "texto": "Sustituye la reflexión por la repetición de una pauta consolidada."
+      }
+    ],
+    "opcion_correcta_id": "3",
+    "pagina_enunciado": 99,
+    "pagina_respuesta": 99
+  },
+  {
+    "id": "roboetica-05-015",
+    "capitulo": 5,
+    "enunciado": "Al examinar la estructura moral, ¿qué carencia identifica el capítulo 5 en las propuestas de aprendizaje moral de las máquinas?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Sustituyen el aprendizaje por diálogos prácticos abiertos a todos los afectados."
+      },
+      {
+        "id": "2",
+        "texto": "Desarrollan mecanismos de crítica de la acción sin capacidad para procesar datos."
+      },
+      {
+        "id": "3",
+        "texto": "Se centran en adquirir valores y dejan sin explicar cómo emitir juicios sobre lo justo y lo injusto."
+      },
+      {
+        "id": "4",
+        "texto": "Se centran en justificar juicios morales y descartan cualquier método de adquisición de valores."
+      },
+      {
+        "id": "5",
+        "texto": "Priorizan las emociones prosociales y prescinden de funciones de utilidad."
+      }
+    ],
+    "opcion_correcta_id": "3",
+    "pagina_enunciado": 100,
+    "pagina_respuesta": 100
+  },
+  {
+    "id": "roboetica-05-016",
+    "capitulo": 5,
+    "enunciado": "Al examinar el contenido moral, ¿qué problema identifica el capítulo 5 al contrastar AlphaGo con la inteligencia moral artificial?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "La inteligencia moral artificial puede justificar nuevos valores, pero no incorporarlos a su entrenamiento."
+      },
+      {
+        "id": "2",
+        "texto": "Se celebra la creatividad estratégica de AlphaGo, mientras se ponen límites a que la máquina enriquezca los valores con argumentos nuevos."
+      },
+      {
+        "id": "3",
+        "texto": "El control aplicado a AlphaGo impide que sus partidas aporten datos a cualquier otro sistema."
+      },
+      {
+        "id": "4",
+        "texto": "Ambos sistemas pueden revisar sus objetivos, pero se les impide repetir estrategias conocidas."
+      },
+      {
+        "id": "5",
+        "texto": "Ambos sistemas tienen libertad para revisar valores, pero se prohíbe a AlphaGo aprender estrategias nuevas."
+      }
+    ],
+    "opcion_correcta_id": "2",
+    "pagina_enunciado": 100,
+    "pagina_respuesta": 100
+  },
+  {
+    "id": "roboetica-05-017",
+    "capitulo": 5,
+    "enunciado": "¿Qué caracteriza al paternalismo que el capítulo 5 detecta en las propuestas de inteligencia moral artificial?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "El programador introduce controles e incentivos para mantener la conducta alineada con los objetivos dados."
+      },
+      {
+        "id": "2",
+        "texto": "Los afectados revisan en diálogo abierto cada objetivo preestablecido."
+      },
+      {
+        "id": "3",
+        "texto": "La máquina adquiere motivaciones morales solo después de justificar sus principios."
+      },
+      {
+        "id": "4",
+        "texto": "Los objetivos quedan determinados por las normas que la máquina acepta libremente."
+      },
+      {
+        "id": "5",
+        "texto": "La máquina se da sus propias leyes sin restricciones ni objetivos iniciales."
+      }
+    ],
+    "opcion_correcta_id": "1",
+    "pagina_enunciado": 101,
+    "pagina_respuesta": 101
+  },
+  {
+    "id": "roboetica-05-018",
+    "capitulo": 5,
+    "enunciado": "¿Qué fuente de motivación moral atribuye el capítulo 5 a los seres humanos al compararlos con una IA guiada por una función de utilidad?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "La expectativa de obtener más recompensas por alcanzar el objetivo asignado."
+      },
+      {
+        "id": "2",
+        "texto": "El resultado de ponderar cuánto contribuye cada valor al rendimiento."
+      },
+      {
+        "id": "3",
+        "texto": "El deber de actuar conforme a lo que tienen buenas razones para considerar justo."
+      },
+      {
+        "id": "4",
+        "texto": "La adaptación a las normas que ofrecen mayor beneficio individual."
+      },
+      {
+        "id": "5",
+        "texto": "La estimación que hace el programador de las preferencias más frecuentes."
+      }
+    ],
+    "opcion_correcta_id": "3",
+    "pagina_enunciado": 101,
+    "pagina_respuesta": 101
+  },
+  {
+    "id": "roboetica-05-019",
+    "capitulo": 5,
+    "enunciado": "¿Dónde arraigan los valores morales postconvencionales según la conclusión del capítulo 5?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "En la clasificación cuantitativa de comportamientos observados."
+      },
+      {
+        "id": "2",
+        "texto": "En la intersubjetividad."
+      },
+      {
+        "id": "3",
+        "texto": "En las convenciones más frecuentes de una comunidad."
+      },
+      {
+        "id": "4",
+        "texto": "En la función de utilidad que maximiza el rendimiento."
+      },
+      {
+        "id": "5",
+        "texto": "En la estimación particular del programador."
+      }
+    ],
+    "opcion_correcta_id": "2",
+    "pagina_enunciado": 102,
+    "pagina_respuesta": 102
+  },
+  {
+    "id": "roboetica-05-020",
+    "capitulo": 5,
+    "enunciado": "¿Qué actividad propone el capítulo 5 para explorar el aprendizaje adaptativo de la IA?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Explorar el entorno de juego XLand."
+      },
+      {
+        "id": "2",
+        "texto": "Representar la habitación china mediante tarjetas."
+      },
+      {
+        "id": "3",
+        "texto": "Responder a los dilemas que propone Moral Machine."
+      },
+      {
+        "id": "4",
+        "texto": "Intentar engañar con el rostro a la IA de Emojify."
+      },
+      {
+        "id": "5",
+        "texto": "Crear una experiencia interactiva con Unity3D."
+      }
+    ],
+    "opcion_correcta_id": "1",
+    "pagina_enunciado": 103,
+    "pagina_respuesta": 103
+  }
+]

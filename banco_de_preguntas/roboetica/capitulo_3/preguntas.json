@@ -1,0 +1,602 @@
+[
+  {
+    "id": "roboetica-03-001",
+    "capitulo": 3,
+    "enunciado": "¿Qué actividad ejemplifica la tarea de clarificación conceptual de la ética?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Convertir un principio de justicia en un reglamento obligatorio."
+      },
+      {
+        "id": "2",
+        "texto": "Recoger datos sobre las preferencias morales más frecuentes."
+      },
+      {
+        "id": "3",
+        "texto": "Diseñar un procedimiento profesional para resolver un conflicto concreto."
+      },
+      {
+        "id": "4",
+        "texto": "Demostrar que las consecuencias de una norma podrían ser aceptadas por todos."
+      },
+      {
+        "id": "5",
+        "texto": "Precisar qué significan los términos morales y cómo se relacionan entre sí."
+      }
+    ],
+    "opcion_correcta_id": "5",
+    "pagina_enunciado": 42,
+    "pagina_respuesta": 42
+  },
+  {
+    "id": "roboetica-03-002",
+    "capitulo": 3,
+    "enunciado": "Según el capítulo 3, ¿qué busca el método trascendental de Kant al fundamentar la moral?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Los hábitos más estables de una comunidad."
+      },
+      {
+        "id": "2",
+        "texto": "Las condiciones que permiten justificar y universalizar un principio moral."
+      },
+      {
+        "id": "3",
+        "texto": "El primer principio que puede darse por válido sin justificación."
+      },
+      {
+        "id": "4",
+        "texto": "La virtud que mejor expresa el carácter de cada persona."
+      },
+      {
+        "id": "5",
+        "texto": "La conducta que maximiza la felicidad agregada."
+      }
+    ],
+    "opcion_correcta_id": "2",
+    "pagina_enunciado": 43,
+    "pagina_respuesta": 43
+  },
+  {
+    "id": "roboetica-03-003",
+    "capitulo": 3,
+    "enunciado": "¿Qué función cumplen los mínimos éticos compartidos en una sociedad moralmente plural?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Hacen posible la convivencia y la coordinación entre personas con distintas concepciones del bien."
+      },
+      {
+        "id": "2",
+        "texto": "Resuelven los desacuerdos por la frecuencia de cada preferencia."
+      },
+      {
+        "id": "3",
+        "texto": "Sustituyen las convicciones de los ciudadanos por las de sus gobernantes."
+      },
+      {
+        "id": "4",
+        "texto": "Establecen un único proyecto de vida buena para toda la población."
+      },
+      {
+        "id": "5",
+        "texto": "Reservan la cooperación a quienes comparten la misma tradición moral."
+      }
+    ],
+    "opcion_correcta_id": "1",
+    "pagina_enunciado": 43,
+    "pagina_respuesta": 43
+  },
+  {
+    "id": "roboetica-03-004",
+    "capitulo": 3,
+    "enunciado": "¿Cómo interviene el velo de ignorancia en la posición original de Rawls según el manual?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Faculta a un árbitro para elegir qué intereses quedan representados."
+      },
+      {
+        "id": "2",
+        "texto": "Lleva a las partes a reorientar sus preferencias para poder acordar mínimos de justicia."
+      },
+      {
+        "id": "3",
+        "texto": "Confirma que cada parte debe conservar intactas sus preferencias iniciales."
+      },
+      {
+        "id": "4",
+        "texto": "Permite a las partes conocer de antemano el beneficio que obtendrá cada una."
+      },
+      {
+        "id": "5",
+        "texto": "Determina qué tradición cultural debe tener prioridad en el acuerdo."
+      }
+    ],
+    "opcion_correcta_id": "2",
+    "pagina_enunciado": 44,
+    "pagina_respuesta": 44
+  },
+  {
+    "id": "roboetica-03-005",
+    "capitulo": 3,
+    "enunciado": "¿Qué papel asigna el liberalismo político al filósofo respecto del consenso cruzado?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Sancionar a quienes se aparten de la tradición democrática."
+      },
+      {
+        "id": "2",
+        "texto": "Sustituir el acuerdo ciudadano por conclusiones obtenidas mediante encuestas."
+      },
+      {
+        "id": "3",
+        "texto": "Negociar cláusulas vinculantes en nombre de todas las partes."
+      },
+      {
+        "id": "4",
+        "texto": "Imponer una jerarquía de proyectos de vida buena."
+      },
+      {
+        "id": "5",
+        "texto": "Aclarar a los ciudadanos el contenido de los principios de justicia que comparten."
+      }
+    ],
+    "opcion_correcta_id": "5",
+    "pagina_enunciado": 44,
+    "pagina_respuesta": 44
+  },
+  {
+    "id": "roboetica-03-006",
+    "capitulo": 3,
+    "enunciado": "¿Qué limitación atribuye el capítulo 3 al liberalismo político como método de fundamentación moral?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Reduce el criterio de validez a la maximización del beneficio agregado."
+      },
+      {
+        "id": "2",
+        "texto": "Descarta la posibilidad de acuerdos entre ciudadanos con intereses distintos."
+      },
+      {
+        "id": "3",
+        "texto": "Su capacidad se limita a interpretar la tradición liberal democrática sin poder juzgar su validez."
+      },
+      {
+        "id": "4",
+        "texto": "Carece de una noción de principios mínimos de justicia compatibles con la pluralidad."
+      },
+      {
+        "id": "5",
+        "texto": "Subordina la convivencia a la imposición de una sola doctrina religiosa."
+      }
+    ],
+    "opcion_correcta_id": "3",
+    "pagina_enunciado": 45,
+    "pagina_respuesta": 45
+  },
+  {
+    "id": "roboetica-03-007",
+    "capitulo": 3,
+    "enunciado": "Según el principio de universalización de la ética discursiva, ¿qué debe poder aceptar sin coacción cada afectado?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "La conservación de toda norma que ya se cumpla habitualmente."
+      },
+      {
+        "id": "2",
+        "texto": "La preferencia mayoritaria con independencia de las consecuencias previstas."
+      },
+      {
+        "id": "3",
+        "texto": "El modo en que la autoridad seleccionó a los participantes del diálogo."
+      },
+      {
+        "id": "4",
+        "texto": "El resultado de una negociación reservada a los agentes con poder de decisión."
+      },
+      {
+        "id": "5",
+        "texto": "Las consecuencias y los efectos secundarios previsibles de que la norma se siga universalmente."
+      }
+    ],
+    "opcion_correcta_id": "5",
+    "pagina_enunciado": 46,
+    "pagina_respuesta": 46
+  },
+  {
+    "id": "roboetica-03-008",
+    "capitulo": 3,
+    "enunciado": "¿Qué tarea reserva la ética discursiva a las personas afectadas por una actividad común?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Determinar qué normas han de orientar esa actividad."
+      },
+      {
+        "id": "2",
+        "texto": "Definir la estructura lógica general de cualquier argumentación."
+      },
+      {
+        "id": "3",
+        "texto": "Autorizar que cada participante aplique su propia regla."
+      },
+      {
+        "id": "4",
+        "texto": "Delegar la justificación de las normas en expertos externos."
+      },
+      {
+        "id": "5",
+        "texto": "Interpretar las normas vigentes como expresión de la tradición."
+      }
+    ],
+    "opcion_correcta_id": "1",
+    "pagina_enunciado": 47,
+    "pagina_respuesta": 47
+  },
+  {
+    "id": "roboetica-03-009",
+    "capitulo": 3,
+    "enunciado": "¿Qué caso sitúa el manual en el origen del giro aplicado de la ética en los años setenta?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "La revelación pública del experimento de Tuskegee."
+      },
+      {
+        "id": "2",
+        "texto": "La aparición de las leyes de la robótica de Asimov."
+      },
+      {
+        "id": "3",
+        "texto": "La creación del primer comité de expertos en inteligencia artificial de la UE."
+      },
+      {
+        "id": "4",
+        "texto": "La publicación de los resultados del programa de Dartmouth."
+      },
+      {
+        "id": "5",
+        "texto": "El debate sobre la habitación china."
+      }
+    ],
+    "opcion_correcta_id": "1",
+    "pagina_enunciado": 47,
+    "pagina_respuesta": 47
+  },
+  {
+    "id": "roboetica-03-010",
+    "capitulo": 3,
+    "enunciado": "¿Qué esperan ofrecer las éticas aplicadas ante los conflictos de un ámbito profesional concreto?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Una descripción estadística de las conductas habituales del sector."
+      },
+      {
+        "id": "2",
+        "texto": "Una lista de sanciones que sustituya a la reflexión de los afectados."
+      },
+      {
+        "id": "3",
+        "texto": "Un mecanismo para identificar qué decisión aprobaría la mayoría sin deliberar."
+      },
+      {
+        "id": "4",
+        "texto": "Un marco de principios, valores y procedimientos desde el que orientar la toma de decisiones."
+      },
+      {
+        "id": "5",
+        "texto": "Un catálogo de decisiones inmediatas que resuelva cada caso con independencia de su contexto."
+      }
+    ],
+    "opcion_correcta_id": "4",
+    "pagina_enunciado": 48,
+    "pagina_respuesta": 48
+  },
+  {
+    "id": "roboetica-03-011",
+    "capitulo": 3,
+    "enunciado": "En la doble función de las éticas aplicadas, ¿cuál corresponde al ámbito teórico?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Coordinar el apoyo profesional a quienes participan en un conflicto."
+      },
+      {
+        "id": "2",
+        "texto": "Implantar en las organizaciones las medidas decididas para un caso concreto."
+      },
+      {
+        "id": "3",
+        "texto": "Negociar las cláusulas de una solución entre las partes implicadas en un caso."
+      },
+      {
+        "id": "4",
+        "texto": "Intervenir directamente en los conflictos sociales que requieren cooperación."
+      },
+      {
+        "id": "5",
+        "texto": "Contribuir a la autocrítica de la filosofía moral y aportar argumentos para justificar sus prescripciones."
+      }
+    ],
+    "opcion_correcta_id": "5",
+    "pagina_enunciado": 49,
+    "pagina_respuesta": 49
+  },
+  {
+    "id": "roboetica-03-012",
+    "capitulo": 3,
+    "enunciado": "¿Qué exige la reciprocidad entre los valores básicos del diálogo orientado al entendimiento?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Considerar por igual los intereses y abrirlos a revisión crítica."
+      },
+      {
+        "id": "2",
+        "texto": "Admitir a los afectados presentes y futuros en el diálogo."
+      },
+      {
+        "id": "3",
+        "texto": "Mantener fijos los intereses declarados al comienzo del diálogo."
+      },
+      {
+        "id": "4",
+        "texto": "Aceptar las decisiones que reflejan la preferencia del grupo mayoritario."
+      },
+      {
+        "id": "5",
+        "texto": "Garantizar a todos los participantes las mismas condiciones para argumentar."
+      }
+    ],
+    "opcion_correcta_id": "1",
+    "pagina_enunciado": 50,
+    "pagina_respuesta": 50
+  },
+  {
+    "id": "roboetica-03-013",
+    "capitulo": 3,
+    "enunciado": "¿Cómo procede la casuística tradicional al aplicar la ética?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Parte de principios generales establecidos a priori y los aplica mediante argumentos prudenciales."
+      },
+      {
+        "id": "2",
+        "texto": "Deriva la norma de las preferencias más frecuentes entre los participantes."
+      },
+      {
+        "id": "3",
+        "texto": "Integra la interpretación de la práctica y la revisión crítica en un proceso circular."
+      },
+      {
+        "id": "4",
+        "texto": "Extrae pautas probables a partir de la experiencia particular de los profesionales."
+      },
+      {
+        "id": "5",
+        "texto": "Convierte en ley positiva la norma nacida del acuerdo entre los afectados."
+      }
+    ],
+    "opcion_correcta_id": "1",
+    "pagina_enunciado": 51,
+    "pagina_respuesta": 51
+  },
+  {
+    "id": "roboetica-03-014",
+    "capitulo": 3,
+    "enunciado": "¿De dónde obtiene la neocasuística sus criterios para orientar la acción?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "De principios obtenidos de la razón pura antes de conocer el caso."
+      },
+      {
+        "id": "2",
+        "texto": "De un contrato hipotético celebrado tras un velo de ignorancia."
+      },
+      {
+        "id": "3",
+        "texto": "De la repetición de una decisión ya ratificada mediante sufragio."
+      },
+      {
+        "id": "4",
+        "texto": "De leyes promulgadas para convertir en obligatorios los acuerdos morales."
+      },
+      {
+        "id": "5",
+        "texto": "De las experiencias particulares en los propios contextos profesionales."
+      }
+    ],
+    "opcion_correcta_id": "5",
+    "pagina_enunciado": 51,
+    "pagina_respuesta": 52
+  },
+  {
+    "id": "roboetica-03-015",
+    "capitulo": 3,
+    "enunciado": "¿Cuál es el propósito de la parte B en la propuesta de Karl-Otto Apel sobre la aplicación de la norma moral?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Extraer de la experiencia profesional criterios para resolver cada caso."
+      },
+      {
+        "id": "2",
+        "texto": "Diseñar la mejor forma de aplicar la norma en la práctica."
+      },
+      {
+        "id": "3",
+        "texto": "Deducir la solución del caso a partir de principios establecidos a priori."
+      },
+      {
+        "id": "4",
+        "texto": "Justificar racionalmente la validez de la norma."
+      },
+      {
+        "id": "5",
+        "texto": "Convertir la norma acordada en una ley positiva."
+      }
+    ],
+    "opcion_correcta_id": "2",
+    "pagina_enunciado": 52,
+    "pagina_respuesta": 52
+  },
+  {
+    "id": "roboetica-03-016",
+    "capitulo": 3,
+    "enunciado": "Según la exposición de la propuesta de Habermas en el capítulo 3, ¿cómo llega a aplicarse una norma moral surgida del acuerdo entre las personas afectadas?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Cada afectado la convierte en un deber personal según sus preferencias."
+      },
+      {
+        "id": "2",
+        "texto": "Un árbitro la convierte en compromiso privado entre las partes del diálogo."
+      },
+      {
+        "id": "3",
+        "texto": "Los profesionales la aplican al caso por analogía con decisiones anteriores."
+      },
+      {
+        "id": "4",
+        "texto": "El Estado la transforma en ley positiva y puede exigir su cumplimiento."
+      },
+      {
+        "id": "5",
+        "texto": "El sector la ejecuta de forma automática al incorporarla al código profesional."
+      }
+    ],
+    "opcion_correcta_id": "4",
+    "pagina_enunciado": 52,
+    "pagina_respuesta": 52
+  },
+  {
+    "id": "roboetica-03-017",
+    "capitulo": 3,
+    "enunciado": "¿Por qué se describe como circular el método de las éticas aplicadas que propone Conill?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Porque combina un movimiento deductivo con otro inductivo."
+      },
+      {
+        "id": "2",
+        "texto": "Porque deriva todas las decisiones de una norma universal fijada de antemano."
+      },
+      {
+        "id": "3",
+        "texto": "Porque cada profesión produce criterios mediante observación empírica y los adopta sin revisión externa."
+      },
+      {
+        "id": "4",
+        "texto": "Porque repite la deliberación hasta obtener un resultado idéntico en todos los sectores."
+      },
+      {
+        "id": "5",
+        "texto": "Porque alterna la aplicación de la norma entre distintas autoridades."
+      }
+    ],
+    "opcion_correcta_id": "1",
+    "pagina_enunciado": 53,
+    "pagina_respuesta": 53
+  },
+  {
+    "id": "roboetica-03-018",
+    "capitulo": 3,
+    "enunciado": "¿Qué se procura reconstruir en el nivel fáctico del método hermenéutico-crítico?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "La justificación universal de los derechos que sostienen la convivencia plural."
+      },
+      {
+        "id": "2",
+        "texto": "Un marco de actuación que surja de los contextos concretos y articule su actividad."
+      },
+      {
+        "id": "3",
+        "texto": "Un acuerdo hipotético previo a la existencia de las instituciones."
+      },
+      {
+        "id": "4",
+        "texto": "Una teoría general de la razón desvinculada de prácticas profesionales."
+      },
+      {
+        "id": "5",
+        "texto": "Las reglas lógicas válidas con independencia de cualquier contexto."
+      }
+    ],
+    "opcion_correcta_id": "2",
+    "pagina_enunciado": 54,
+    "pagina_respuesta": 54
+  },
+  {
+    "id": "roboetica-03-019",
+    "capitulo": 3,
+    "enunciado": "Si alguien comprende un mensaje y acepta su contenido, pero duda de que el emisor esté siendo sincero, ¿qué pretensión de validez cuestiona?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "La pertinencia."
+      },
+      {
+        "id": "2",
+        "texto": "La inteligibilidad."
+      },
+      {
+        "id": "3",
+        "texto": "La verdad."
+      },
+      {
+        "id": "4",
+        "texto": "La rectitud."
+      },
+      {
+        "id": "5",
+        "texto": "La veracidad."
+      }
+    ],
+    "opcion_correcta_id": "5",
+    "pagina_enunciado": 55,
+    "pagina_respuesta": 55
+  },
+  {
+    "id": "roboetica-03-020",
+    "capitulo": 3,
+    "enunciado": "¿Qué tipo de discurso se requiere cuando se cuestiona la rectitud de la norma en que se apoya un acto de habla?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Una aclaración lingüística que defina los términos del mensaje."
+      },
+      {
+        "id": "2",
+        "texto": "Un discurso práctico que examine argumentativamente la norma."
+      },
+      {
+        "id": "3",
+        "texto": "Una explicación de las intenciones privadas del hablante."
+      },
+      {
+        "id": "4",
+        "texto": "Un discurso teórico centrado en contrastar la verdad de los hechos enunciados."
+      },
+      {
+        "id": "5",
+        "texto": "Una descripción de los efectos que el mensaje produjo en el oyente."
+      }
+    ],
+    "opcion_correcta_id": "2",
+    "pagina_enunciado": 55,
+    "pagina_respuesta": 56
+  }
+]

@@ -1,0 +1,602 @@
+[
+  {
+    "id": "roboetica-06-001",
+    "capitulo": 6,
+    "enunciado": "¿De qué dos principios parte el capítulo 6 para proponer una infraestructura ética que permita gestionar la confianza?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Del principio kantiano de publicidad y del principio de explicabilidad."
+      },
+      {
+        "id": "2",
+        "texto": "Del principio de igualdad y del principio de subsidiariedad."
+      },
+      {
+        "id": "3",
+        "texto": "Del principio de beneficencia y del principio de precaución."
+      },
+      {
+        "id": "4",
+        "texto": "Del principio de autonomía y del principio de no maleficencia."
+      },
+      {
+        "id": "5",
+        "texto": "Del principio de universalización y del principio de sostenibilidad."
+      }
+    ],
+    "opcion_correcta_id": "1",
+    "pagina_enunciado": 107,
+    "pagina_respuesta": 107
+  },
+  {
+    "id": "roboetica-06-002",
+    "capitulo": 6,
+    "enunciado": "En el estudio de Jobin, Ienca y Vayena, ¿qué dos tipos de entidades elaboraron conjuntamente casi la mitad de los documentos analizados?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Las empresas privadas y las agencias gubernamentales."
+      },
+      {
+        "id": "2",
+        "texto": "Las instituciones de investigación y las asociaciones profesionales."
+      },
+      {
+        "id": "3",
+        "texto": "Las alianzas del sector privado y las fundaciones científicas."
+      },
+      {
+        "id": "4",
+        "texto": "Las organizaciones intergubernamentales y las organizaciones sin fines de lucro."
+      },
+      {
+        "id": "5",
+        "texto": "Las federaciones sindicales y los partidos políticos."
+      }
+    ],
+    "opcion_correcta_id": "1",
+    "pagina_enunciado": 110,
+    "pagina_respuesta": 110
+  },
+  {
+    "id": "roboetica-06-003",
+    "capitulo": 6,
+    "enunciado": "¿Qué combinación de instrumentos atribuye el capítulo 6 a la iniciativa de gobernanza de la IA del gobierno neozelandés?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Un reglamento de certificación, una guía para auditores y un registro de sanciones."
+      },
+      {
+        "id": "2",
+        "texto": "Un código de conducta empresarial, un comité de expertos y una memoria ambiental."
+      },
+      {
+        "id": "3",
+        "texto": "Una ley de acceso a la información, un registro de algoritmos y una carta de servicios."
+      },
+      {
+        "id": "4",
+        "texto": "Un código ético, una carta de derechos y deberes y un informe de transparencia."
+      },
+      {
+        "id": "5",
+        "texto": "Un catálogo de buenas prácticas, un sistema de reclamaciones y un informe de auditoría."
+      }
+    ],
+    "opcion_correcta_id": "4",
+    "pagina_enunciado": 110,
+    "pagina_respuesta": 110
+  },
+  {
+    "id": "roboetica-06-004",
+    "capitulo": 6,
+    "enunciado": "Según la nota del capítulo 6 sobre transparencia y explicabilidad, ¿qué debe añadirse a la publicación del código de un algoritmo para que pueda hablarse de explicabilidad?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Una lista de las personas que aprobaron la publicación."
+      },
+      {
+        "id": "2",
+        "texto": "Un índice que permita localizar las distintas versiones del código."
+      },
+      {
+        "id": "3",
+        "texto": "Un registro de las veces que se ha consultado el repositorio."
+      },
+      {
+        "id": "4",
+        "texto": "La certificación de que el archivo publicado coincide con el desplegado."
+      },
+      {
+        "id": "5",
+        "texto": "Una descripción comprensible para los afectados de qué significa el código, por qué es así y cómo actúa."
+      }
+    ],
+    "opcion_correcta_id": "5",
+    "pagina_enunciado": 111,
+    "pagina_respuesta": 111
+  },
+  {
+    "id": "roboetica-06-005",
+    "capitulo": 6,
+    "enunciado": "Según el capítulo 6 del manual, ¿qué dos límites tienen los marcos legislativos para regular la IA?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "El desfase entre el cambio técnico y la revisión jurídica, y el alcance estatal ante procesos globalizados."
+      },
+      {
+        "id": "2",
+        "texto": "El exceso de acuerdos internacionales y la revisión técnica antes de cada despliegue."
+      },
+      {
+        "id": "3",
+        "texto": "La lentitud del cambio tecnológico y la vigencia mundial de las normas nacionales."
+      },
+      {
+        "id": "4",
+        "texto": "La falta de iniciativas de autorregulación y el coste de publicar memorias de responsabilidad."
+      },
+      {
+        "id": "5",
+        "texto": "La incapacidad de los sistemas de IA para operar fuera del sector público."
+      }
+    ],
+    "opcion_correcta_id": "1",
+    "pagina_enunciado": 112,
+    "pagina_respuesta": 112
+  },
+  {
+    "id": "roboetica-06-006",
+    "capitulo": 6,
+    "enunciado": "Según el capítulo 6, ¿qué incentivo estratégico puede esconderse tras algunas iniciativas empresariales de autorregulación de la IA?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Facilitar que los órganos reguladores suspendan proyectos sin intervención empresarial."
+      },
+      {
+        "id": "2",
+        "texto": "Trasladar por completo la supervisión al Estado para eliminar controles privados."
+      },
+      {
+        "id": "3",
+        "texto": "Garantizar que todos los códigos de empresa se conviertan en leyes internacionales."
+      },
+      {
+        "id": "4",
+        "texto": "Hacer obligatoria la participación de los afectados en los consejos internos."
+      },
+      {
+        "id": "5",
+        "texto": "Evitar normas estatales que puedan limitar los beneficios de aplicar la IA."
+      }
+    ],
+    "opcion_correcta_id": "5",
+    "pagina_enunciado": 112,
+    "pagina_respuesta": 113
+  },
+  {
+    "id": "roboetica-06-007",
+    "capitulo": 6,
+    "enunciado": "¿A qué ámbito se circunscribe la propuesta de gobernanza de AI Watch que examina el manual?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "A la administración pública."
+      },
+      {
+        "id": "2",
+        "texto": "A los consejos de dirección de empresas privadas."
+      },
+      {
+        "id": "3",
+        "texto": "A los organismos que financian exclusivamente investigación básica."
+      },
+      {
+        "id": "4",
+        "texto": "A las entidades que elaboran códigos deontológicos profesionales."
+      },
+      {
+        "id": "5",
+        "texto": "A las asociaciones civiles dedicadas a las tecnologías de consumo."
+      }
+    ],
+    "opcion_correcta_id": "1",
+    "pagina_enunciado": 114,
+    "pagina_respuesta": 114
+  },
+  {
+    "id": "roboetica-06-008",
+    "capitulo": 6,
+    "enunciado": "Según el análisis de la Data Governance Act en el capítulo 6, ¿qué buscan preservar los instrumentos técnicos cuando terceros usan los datos?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "La protección, la privacidad y la confidencialidad de los datos."
+      },
+      {
+        "id": "2",
+        "texto": "La exclusividad del primer usuario autorizado para reutilizar los datos."
+      },
+      {
+        "id": "3",
+        "texto": "El anonimato de las organizaciones que realizan la cesión."
+      },
+      {
+        "id": "4",
+        "texto": "La superioridad comercial de quienes recopilaron primero los datos."
+      },
+      {
+        "id": "5",
+        "texto": "La propiedad pública de todos los modelos entrenados con los datos."
+      }
+    ],
+    "opcion_correcta_id": "1",
+    "pagina_enunciado": 114,
+    "pagina_respuesta": 114
+  },
+  {
+    "id": "roboetica-06-009",
+    "capitulo": 6,
+    "enunciado": "¿Cómo se concreta la idea de «ciencia con y para la sociedad» en la propuesta de investigación e innovación responsables?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Delegando las prioridades de investigación en las empresas financiadoras."
+      },
+      {
+        "id": "2",
+        "texto": "Reuniendo datos sobre la población para sustituir su intervención directa."
+      },
+      {
+        "id": "3",
+        "texto": "Consultando a la ciudadanía solo después de cerrar las decisiones científicas."
+      },
+      {
+        "id": "4",
+        "texto": "Incluyendo a los afectados en la valoración, el desarrollo y la toma de decisiones sobre la investigación."
+      },
+      {
+        "id": "5",
+        "texto": "Reduciendo el papel social de la ciencia a divulgar resultados ya publicados."
+      }
+    ],
+    "opcion_correcta_id": "4",
+    "pagina_enunciado": 114,
+    "pagina_respuesta": 114
+  },
+  {
+    "id": "roboetica-06-010",
+    "capitulo": 6,
+    "enunciado": "¿Qué ejemplo dan las Directrices éticas para una IA confiable, citadas en el capítulo 6, para que las organizaciones puedan poner en práctica sus marcos de gobernanza y rendición de cuentas?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Designar a una persona responsable de las cuestiones éticas o establecer un consejo de ética interno o externo."
+      },
+      {
+        "id": "2",
+        "texto": "Exigir que los órganos legislativos ratifiquen todas las decisiones de una empresa."
+      },
+      {
+        "id": "3",
+        "texto": "Sustituir el seguimiento de las decisiones por un informe sobre rentabilidad."
+      },
+      {
+        "id": "4",
+        "texto": "Crear un comité integrado exclusivamente por clientes elegidos por sorteo."
+      },
+      {
+        "id": "5",
+        "texto": "Delegar la evaluación ética en el proveedor del sistema como requisito general."
+      }
+    ],
+    "opcion_correcta_id": "1",
+    "pagina_enunciado": 116,
+    "pagina_respuesta": 116
+  },
+  {
+    "id": "roboetica-06-011",
+    "capitulo": 6,
+    "enunciado": "¿Qué reparto de funciones propone el manual entre Estado, mercado y sociedad civil en la gobernanza de la inteligencia robótica?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Autorregulación estatal, control legislativo del mercado y consulta técnica a la sociedad civil."
+      },
+      {
+        "id": "2",
+        "texto": "Regulación empresarial, autorregulación ciudadana y control consultivo del Estado."
+      },
+      {
+        "id": "3",
+        "texto": "Regulación estatal, autorregulación del mercado y control y participación de la sociedad civil."
+      },
+      {
+        "id": "4",
+        "texto": "Control de la sociedad civil por el mercado, autorregulación ciudadana y financiación estatal."
+      },
+      {
+        "id": "5",
+        "texto": "Regulación de la sociedad civil, cumplimiento voluntario del Estado y auditoría exclusiva del mercado."
+      }
+    ],
+    "opcion_correcta_id": "3",
+    "pagina_enunciado": 117,
+    "pagina_respuesta": 117
+  },
+  {
+    "id": "roboetica-06-012",
+    "capitulo": 6,
+    "enunciado": "¿Qué documento de la infraestructura ética establece públicamente valores, conductas exigibles y compromisos de una organización?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "El informe de explicabilidad."
+      },
+      {
+        "id": "2",
+        "texto": "El registro de buenas prácticas."
+      },
+      {
+        "id": "3",
+        "texto": "El código de ética."
+      },
+      {
+        "id": "4",
+        "texto": "La memoria de responsabilidad social."
+      },
+      {
+        "id": "5",
+        "texto": "El acta de auditoría ética."
+      }
+    ],
+    "opcion_correcta_id": "3",
+    "pagina_enunciado": 118,
+    "pagina_respuesta": 118
+  },
+  {
+    "id": "roboetica-06-013",
+    "capitulo": 6,
+    "enunciado": "¿Qué instrumento de la infraestructura ética se define como un canal abierto y confidencial para comunicar incumplimientos, sugerencias y buenas prácticas?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "La auditoría ética."
+      },
+      {
+        "id": "2",
+        "texto": "El código de ética."
+      },
+      {
+        "id": "3",
+        "texto": "La comisión de ética."
+      },
+      {
+        "id": "4",
+        "texto": "La línea ética."
+      },
+      {
+        "id": "5",
+        "texto": "El informe de explicabilidad."
+      }
+    ],
+    "opcion_correcta_id": "4",
+    "pagina_enunciado": 118,
+    "pagina_respuesta": 118
+  },
+  {
+    "id": "roboetica-06-014",
+    "capitulo": 6,
+    "enunciado": "¿Quiénes integran la comisión de ética en la infraestructura que describe el manual?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Representantes de los distintos grupos de interés materiales de la organización."
+      },
+      {
+        "id": "2",
+        "texto": "Especialistas externos seleccionados por su capacidad para certificar el software."
+      },
+      {
+        "id": "3",
+        "texto": "Autoridades públicas ajenas a las actividades de la organización."
+      },
+      {
+        "id": "4",
+        "texto": "Exclusivamente los directivos autorizados para aprobar los presupuestos."
+      },
+      {
+        "id": "5",
+        "texto": "Solo quienes han presentado una notificación en la línea ética."
+      }
+    ],
+    "opcion_correcta_id": "1",
+    "pagina_enunciado": 119,
+    "pagina_respuesta": 119
+  },
+  {
+    "id": "roboetica-06-015",
+    "capitulo": 6,
+    "enunciado": "¿Dónde se integra el informe de explicabilidad en la infraestructura ética descrita?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Dentro de la memoria de responsabilidad social."
+      },
+      {
+        "id": "2",
+        "texto": "Como anexo de los contratos de los programadores."
+      },
+      {
+        "id": "3",
+        "texto": "Como parte de las instrucciones de la línea ética."
+      },
+      {
+        "id": "4",
+        "texto": "Dentro del registro público de buenas prácticas."
+      },
+      {
+        "id": "5",
+        "texto": "En el reglamento interno de la comisión de ética."
+      }
+    ],
+    "opcion_correcta_id": "1",
+    "pagina_enunciado": 119,
+    "pagina_respuesta": 119
+  },
+  {
+    "id": "roboetica-06-016",
+    "capitulo": 6,
+    "enunciado": "¿Qué debe permitir la selección de indicadores en una memoria de responsabilidad social?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Que el órgano de dirección pueda sustituir los indicadores por estimaciones informales."
+      },
+      {
+        "id": "2",
+        "texto": "Que solo se publiquen los datos que la organización no puede verificar."
+      },
+      {
+        "id": "3",
+        "texto": "Que los indicadores cambien para evitar comparaciones entre periodos."
+      },
+      {
+        "id": "4",
+        "texto": "Que los resultados se expresen únicamente mediante testimonios internos."
+      },
+      {
+        "id": "5",
+        "texto": "Que los impactos comunicados puedan medirse, compararse y auditarse."
+      }
+    ],
+    "opcion_correcta_id": "5",
+    "pagina_enunciado": 119,
+    "pagina_respuesta": 119
+  },
+  {
+    "id": "roboetica-06-017",
+    "capitulo": 6,
+    "enunciado": "¿Para qué se mantiene una base pública de conductas y procedimientos de buen hacer en la infraestructura ética?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Para almacenar denuncias confidenciales y resolverlas sin intervención de la comisión."
+      },
+      {
+        "id": "2",
+        "texto": "Para publicar las sanciones de los profesionales tras la auditoría."
+      },
+      {
+        "id": "3",
+        "texto": "Para facilitar el intercambio de ideas y experiencias entre quienes participan en la actividad."
+      },
+      {
+        "id": "4",
+        "texto": "Para convertir cada práctica comunicada en una norma vinculante."
+      },
+      {
+        "id": "5",
+        "texto": "Para sustituir la documentación de los impactos económicos y ambientales."
+      }
+    ],
+    "opcion_correcta_id": "3",
+    "pagina_enunciado": 120,
+    "pagina_respuesta": 120
+  },
+  {
+    "id": "roboetica-06-018",
+    "capitulo": 6,
+    "enunciado": "¿Qué función cumple el cuadro de mandos en el sistema de monitorización ética?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "Registrar únicamente los compromisos enunciados por la organización."
+      },
+      {
+        "id": "2",
+        "texto": "Elegir qué grupos de interés pueden intervenir en el diálogo."
+      },
+      {
+        "id": "3",
+        "texto": "Recoger votos vinculantes de la comisión sobre la continuidad de proyectos."
+      },
+      {
+        "id": "4",
+        "texto": "Organizar indicadores que permitan hacer seguimiento y escrutinio del cumplimiento y los impactos."
+      },
+      {
+        "id": "5",
+        "texto": "Adjudicar automáticamente sanciones ante las desviaciones de rendimiento."
+      }
+    ],
+    "opcion_correcta_id": "4",
+    "pagina_enunciado": 120,
+    "pagina_respuesta": 120
+  },
+  {
+    "id": "roboetica-06-019",
+    "capitulo": 6,
+    "enunciado": "¿Qué se analiza específicamente en la auditoría ética, además del funcionamiento de los instrumentos de la infraestructura?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "La rapidez con que se reciben avisos a través de la línea ética."
+      },
+      {
+        "id": "2",
+        "texto": "El número de ideas nuevas que podrían entrar en el registro de prácticas."
+      },
+      {
+        "id": "3",
+        "texto": "La coherencia entre lo que la organización declara y lo que realmente hace."
+      },
+      {
+        "id": "4",
+        "texto": "Qué informes prefiere consultar cada grupo de interés."
+      },
+      {
+        "id": "5",
+        "texto": "La coincidencia entre el formato de los informes y el de otras organizaciones."
+      }
+    ],
+    "opcion_correcta_id": "3",
+    "pagina_enunciado": 120,
+    "pagina_respuesta": 120
+  },
+  {
+    "id": "roboetica-06-020",
+    "capitulo": 6,
+    "enunciado": "¿En qué consiste la actividad práctica basada en el caso ATEAC de Google?",
+    "opciones": [
+      {
+        "id": "1",
+        "texto": "En una comparación estadística entre comités públicos y privados."
+      },
+      {
+        "id": "2",
+        "texto": "En una auditoría automatizada de las herramientas de Google."
+      },
+      {
+        "id": "3",
+        "texto": "En un seminario-taller con un experto para analizar el caso y obtener orientaciones sobre comités de ética."
+      },
+      {
+        "id": "4",
+        "texto": "En un simulacro de votación para nombrar al responsable de un proyecto."
+      },
+      {
+        "id": "5",
+        "texto": "En un ejercicio de diseño de un código fuente para identificar conflictos de interés."
+      }
+    ],
+    "opcion_correcta_id": "3",
+    "pagina_enunciado": 121,
+    "pagina_respuesta": 121
+  }
+]
