@@ -16,4 +16,6 @@ el directorio solo está disponible de manera local en el directorio del proyect
 - Las preguntas se almacenan en directorios expecificando el capitulo/bloque del cual se extrajo.
 - Las preguntas de los examenes/test deben aparecer en orden aleatorio. El orden de selección de las respuestas de las preguntas también debe ser aleatorio.
 - Un examen/test no puede tener preguntas repetidas.
+- Solo se permite seleccionar una respuesta por pregunta.
+- Cada pregunta tiene 5 opciones de respuesta pero solo una es correcta.
 - Al finalizar el examen/test debe aparecer la puntuación obtenida, indicar si la respuesta marcada es correcta, si no lo es, debe indicar la solución correcta.
